@@ -1,0 +1,2753 @@
+{
+  "schema_version": "1.0",
+  "title": "Dozer public account reference register",
+  "author": "Dave Alexander - proposed operating plan",
+  "as_of": "2026-11-25",
+  "status": "earlier_reference_only",
+  "privacy": "Sharing version containing public research and clearly labeled proposals.",
+  "profile_count": 12,
+  "proposed_research_candidate_count": 12,
+  "initial_queue": {
+    "status": "earlier_reference_only",
+    "entity_record_count": 0,
+    "deduplicated_research_group_count": 0,
+    "qualified_opportunity_count": null,
+    "account_ids": [],
+    "qualification": "These earlier research profiles are reference material only. They do not establish an active account queue or a qualified opportunity."
+  },
+  "evidence_categories": [
+    "public primary-source fact",
+    "company-advertised capability",
+    "Dave proposal",
+    "illustrative scenario",
+    "unknown"
+  ],
+  "null_policy": "Unknown fields remain null. A null does not mean false, zero, no incumbent or no opportunity. Public fact records describe what the cited primary source states; field performance, purchase intent and present status may remain unverified.",
+  "accounts": [
+    {
+      "account_id": "ACC-09",
+      "entity": "Granite Construction",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM09",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "SR 202 widening and trestle replacement",
+        "source_id": "AM09",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate compatible machines and pedestrian interfaces in earthwork, utilities, paving or structures.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "On October 27, 2026, Granite announced an approximately $16 million SR 202 widening and trestle-replacement award. Work includes earthwork, utilities, paving and structures, with expected Q4 2026–Q4 2027 delivery.",
+        "source_ids": [
+          "AM09"
+        ],
+        "date_as_recorded": "2026-10-27",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Project timing is expected. No purchase interest, Dozer budget, eligible-unit count or relationship established.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Prioritize regional discovery around a named near-term work phase, subject to equipment control.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Which compatible machines and pedestrian interfaces does Granite control, and is enough of the relevant phase left for a pilot?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Which compatible machines and pedestrian interfaces does Granite control, and is enough of the relevant phase left for a pilot?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Expected Q4 2026 through Q4 2027 delivery",
+        "evidence_status": "expected schedule",
+        "qualification": "Actual start, current phase and pilot window must be verified.",
+        "source_ids": [
+          "AM09"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-09",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM09"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-10",
+      "entity": "FlatironDragados",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / dam JV",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM10",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "Anderson Dam seismic retrofit",
+        "source_id": "AM10",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate earthmoving and machine-person interfaces in embankment, spillway or outlet work.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "FlatironDragados announced an Anderson Dam retrofit joint venture with Sukut on August 20, 2026. The scope includes embankment, spillway, outlet and related works; physical construction was expected in early 2027.",
+        "source_ids": [
+          "AM10"
+        ],
+        "date_as_recorded": "2026-08-20",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "The same project also appears under Sukut; deduplicate opportunities and units. Award value is not technology budget.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Research a pre-mobilization pilot with the joint venture’s equipment and safety owners.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Joint-venture technology procurement and equipment-budget authority; partner roles unresolved",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Who within the JV controls technology procurement, and which partner supplies or operates the eligible fleet?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Who within the JV controls technology procurement, and which partner supplies or operates the eligible fleet?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If the shared Anderson Dam evaluation earns funded scope, expand eligible JV machines through the confirmed purchaser; count the same JV purchase and physical units once.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Physical construction expected early 2027",
+        "evidence_status": "expected schedule",
+        "qualification": "Title says begins work; body distinguishes physical retrofit construction. Confirm mobilization.",
+        "source_ids": [
+          "AM10"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "anderson-dam-jv",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [
+          "ACC-16"
+        ],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM10"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-11",
+      "entity": "Skanska USA Civil",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / rail",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM11",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "MBTA North Station Draw One bridge, track and signal project",
+        "source_id": "AM11",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate a narrow machine-person visibility workflow with rail-site deployment permission.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Skanska announced a $1 billion MBTA North Station Draw One bridge, track and signal contract. The release schedules work from May 2026 through fall 2032.",
+        "source_ids": [
+          "AM11"
+        ],
+        "date_as_recorded": "2026; Q2 order booking; publication day not rendered",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Publication day was not rendered. Schedule is announced, not independently verified progress; budget and product suitability are unknown.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Assess a narrow suitable equipment workflow within a long-duration civil project.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Which work fronts have an unresolved machine-person visibility problem, and who authorizes devices in the operating rail environment?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Which work fronts have an unresolved machine-person visibility problem, and who authorizes devices in the operating rail environment?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Announced May 2026 through fall 2032 work",
+        "evidence_status": "announced schedule",
+        "qualification": "Publication day missing; current project phase unverified.",
+        "source_ids": [
+          "AM11"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-11",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM11"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-12",
+      "entity": "The Walsh Group",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / bridge JV",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM12",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "Brent Spence Bridge Corridor",
+        "source_id": "AM12",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate one equipment workflow in approach works, utility relocation or river-foundation preparation.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Walsh-Kokosing announced Brent Spence Bridge Corridor groundbreaking in May 2026, with early approach work, utility relocations and preparations for river foundations.",
+        "source_ids": [
+          "AM12"
+        ],
+        "date_as_recorded": "2026-05",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "JV and project value do not imply Walsh-wide authority, addressable unit counts or purchase intent.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Qualify one project-level deployment through joint equipment and safety leadership.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Joint-venture technology procurement and equipment-budget authority; partner roles unresolved",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Can JV leaders sponsor a narrow equipment trial, and which entity owns the budget and machines?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Can JV leaders sponsor a narrow equipment trial, and which entity owns the budget and machines?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "May 2026 groundbreaking and early works",
+        "evidence_status": "dated announcement of activity",
+        "qualification": "Confirm current work front and JV decision calendar.",
+        "source_ids": [
+          "AM12"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-12",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM12"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-13",
+      "entity": "Webber / Ferrovial Construction",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / highway JV",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM13",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "SH 99 Grand Parkway Segment B-1",
+        "source_id": "AM13",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate one equipment workflow in a verified upcoming work front.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "TxDOT’s current SH 99 Grand Parkway Segment B-1 FAQ identifies Ferrovial Construction-Webber 99 as the selected team and a July 2026 design-build contract award. Construction is anticipated in 2027, with completion in 2032.",
+        "source_ids": [
+          "AM13"
+        ],
+        "date_as_recorded": "Undated; describes July 2026 contract award; checked 2026-11-25",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "The current FAQ supersedes older June 2026 scheduling assumptions. An award is not Dozer buying intent. The separate $1.2 billion Webber headline traces to 2024, not a new 2026 award.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Qualify a 2027 pre-mobilization opportunity with the contracting joint venture.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Joint-venture technology procurement and equipment-budget authority; partner roles unresolved",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Where is the next relevant work front, who controls its machines, and what safety or production information is missing today?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Where is the next relevant work front, who controls its machines, and what safety or production information is missing today?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Construction anticipated in 2027; completion in 2032",
+        "evidence_status": "anticipated schedule",
+        "qualification": "Current FAQ supersedes older June hearing schedule; verify actual mobilization.",
+        "source_ids": [
+          "AM13"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-13",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM13"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions.",
+      "entity_relationship_note": "Ferrovial Construction-Webber 99 contracting team must be distinguished from parent or operating-entity records."
+    },
+    {
+      "account_id": "ACC-14",
+      "entity": "Kiewit",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / incumbent differentiation",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM14",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": null,
+        "source_id": "AM14",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate an unserved safety or productivity need beyond existing personnel detection.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Kiewit describes selecting two personnel-detection systems and starting installation on more than 1,000 machines in late Q3 2024. It also describes OEM work on collision mitigation.",
+        "source_ids": [
+          "AM14"
+        ],
+        "date_as_recorded": "Undated; describes Q3 2024 rollout and early-2025 plans",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Article date was not rendered; rollout completion is unverified. The separate 1,860 figure is seatbelt reminders, not camera installations.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Treat as an incumbent differentiation account, not an assumed easy first win.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": {
+        "description": "Kiewit reports selection of two personnel-detection systems and installation beginning on more than 1,000 machines in late Q3 2024; providers and current completion not established here.",
+        "source_ids": [
+          "AM14"
+        ],
+        "coverage": "existing personnel-detection program; current scope unverified"
+      },
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "What useful safety or productivity capability remains unavailable from current systems, and where would additional hardware justify its cost?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "What useful safety or productivity capability remains unavailable from current systems, and where would additional hardware justify its cost?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": null,
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-14",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM14"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-15",
+      "entity": "Sundt",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM15",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "Odessa I-20 improvements",
+        "source_id": "AM15",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate compatible equipment in remaining grading, paving, drainage or bridge phases.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Sundt’s Odessa I-20 improvements page labels the project in progress and describes grading, paving, drainage and four bridge structures within a 5.1-mile reconstruction.",
+        "source_ids": [
+          "AM15"
+        ],
+        "date_as_recorded": "Undated; checked 2026-11-25",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Undated page; current phase and remaining duration need confirmation. No Dozer relationship or budget established.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Qualify a remaining equipment-heavy Texas work phase and an accountable field sponsor.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Which remaining phases allow observation, a practical operational change and measurement within a pilot?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Which remaining phases allow observation, a practical operational change and measurement within a pilot?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Undated project page labels work in progress",
+        "evidence_status": "undated source-described status",
+        "qualification": "Remaining work and duration need confirmation.",
+        "source_ids": [
+          "AM15"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-15",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM15"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-16",
+      "entity": "Sukut Construction",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Earthmoving / dam JV",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM16",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "Anderson Dam seismic retrofit",
+        "source_id": "AM16",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate an earthmoving workflow within shared JV equipment control.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Sukut’s August 20, 2026 announcement confirms participation in the FlatironDragados-led Anderson Dam retrofit joint venture, with construction expected in early 2027.",
+        "source_ids": [
+          "AM16"
+        ],
+        "date_as_recorded": "2026-08-20",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Same project as FlatironDragados; do not count as a second independent opportunity without a distinct purchase. Project value is not Dozer demand.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Evaluate an earthmoving-specific entry while coordinating the shared JV account.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Joint-venture technology procurement and equipment-budget authority; partner roles unresolved",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Does Sukut control the relevant fleet decision, or would an independently controlled site offer a clearer first pilot?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Does Sukut control the relevant fleet decision, or would an independently controlled site offer a clearer first pilot?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If the shared Anderson Dam evaluation earns funded scope, expand eligible JV machines through the confirmed purchaser; count the same JV purchase and physical units once.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "Physical construction expected early 2027",
+        "evidence_status": "expected schedule",
+        "qualification": "Shared with FlatironDragados; do not count another event or opportunity.",
+        "source_ids": [
+          "AM16"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "anderson-dam-jv",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [
+          "ACC-10"
+        ],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM16"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-17",
+      "entity": "Zachry Construction Corporation",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Heavy civil / bridge JV",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM17",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "US-70 Roosevelt Bridge replacement",
+        "source_id": "AM17",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate compatible equipment during bridge construction or demolition, subject to mobilization and traffic constraints.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Zachry Construction and Traylor Bros. announced selection for the US-70 Roosevelt Bridge replacement in April 2026. Scope includes a new crossing, demolition and maintaining traffic on the existing bridge.",
+        "source_ids": [
+          "AM17"
+        ],
+        "date_as_recorded": "2026-04-28",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Distinguish Zachry Construction from other Zachry entities. No Dozer interest, installation plan or qualified budget established.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Research the named regional JV and actual equipment mobilization schedule.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Joint-venture technology procurement and equipment-budget authority; partner roles unresolved",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Does the JV or an affiliate control safety-technology decisions, and when will compatible machines operate on the relevant work front?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Does the JV or an affiliate control safety-technology decisions, and when will compatible machines operate on the relevant work front?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": {
+        "description": "April 2026 project selection",
+        "evidence_status": "dated award only",
+        "qualification": "No verified equipment mobilization date or purchasing trigger.",
+        "source_ids": [
+          "AM17"
+        ],
+        "verified_purchase_decision_date": null
+      },
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-17",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM17"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions.",
+      "entity_relationship_note": "Zachry Construction/Traylor Bros. JV; do not conflate other Zachry entities."
+    },
+    {
+      "account_id": "ACC-18",
+      "entity": "Allan Myers",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Construction / materials / incumbent differentiation",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM18",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": null,
+        "source_id": "AM18",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate an off-road need complementary to existing vehicle and plant imaging systems.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Allan Myers says company-owned vehicles use Netradyne Driver and all 23 asphalt plants use Look, Lock ’n Load imaging to confirm truck positioning before loading.",
+        "source_ids": [
+          "AM18"
+        ],
+        "date_as_recorded": "Undated; checked 2026-11-25",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "Company-reported deployments are not independently validated. Existing systems require a distinct, demonstrated unmet need before additional technology is proposed.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Test a complementary off-road need against existing camera and loadout systems.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": {
+        "description": "Allan Myers reports Netradyne Driver on company-owned vehicles and Look, Lock ’n Load imaging at 23 asphalt plants.",
+        "source_ids": [
+          "AM18"
+        ],
+        "coverage": "company-reported vehicle/plant systems; complementary off-road gap unqualified"
+      },
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Site equipment/safety sponsor able to assess a gap in current systems",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Which machine-worker interaction or productive-work measurement remains unserved by the current driving and plant systems?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Which machine-worker interaction or productive-work measurement remains unserved by the current driving and plant systems?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": null,
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-18",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM18"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-19",
+      "entity": "Martin Marietta",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Aggregates / surface operations",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM19",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": null,
+        "source_id": "AM19",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate one suitable surface-operation mobile-equipment exposure gap.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "In a June 27, 2025 safety message, Martin Marietta’s CEO emphasized situational awareness, line-of-fire exposure and vigilance around mobile equipment.",
+        "source_ids": [
+          "AM19"
+        ],
+        "date_as_recorded": "2025-06-27",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "A dated safety priority is not current purchasing intent. Machine compatibility, incumbent technology and procurement requirements remain unknown.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Consider one surface-operation pilot after confirming product and site suitability.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Which site has a measurable mobile-equipment exposure gap and a sponsor authorized to evaluate additional detection?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Which site has a measurable mobile-equipment exposure gap and a sponsor authorized to evaluate additional detection?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": null,
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-19",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM19"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    },
+    {
+      "account_id": "ACC-20",
+      "entity": "Vulcan Materials",
+      "entity_identity_confirmed": true,
+      "segment": {
+        "label": "Aggregates / yard",
+        "evidence_category": "Dave proposal",
+        "purpose": "planning filter, not verified corporate taxonomy"
+      },
+      "relationship_source": "Proposed",
+      "current_relationship_stage": {
+        "description": "Proposed research candidate; no Dozer relationship or qualified opportunity established by the cited public evidence.",
+        "evidence_category": "Dave proposal",
+        "source_id": "AM20",
+        "current_confirmation": null
+      },
+      "relevant_operating_site_or_project": {
+        "description": "Conroe, Texas aggregates yard",
+        "source_id": "AM20",
+        "relationship_to_dozer_engagement_confirmed": null,
+        "qualification": "Public operational relevance does not establish that this is the site of a Dozer engagement."
+      },
+      "equipment_or_use_case": {
+        "known_eligible_equipment": null,
+        "proposed_discovery_focus": "Investigate recurring loading, haul or pedestrian interaction at the yard.",
+        "evidence_category": "Dave proposal"
+      },
+      "dated_public_evidence": {
+        "text": "Vulcan’s official directory identifies the Conroe, Texas location as an aggregates yard. This establishes a specific operating facility for further qualification.",
+        "source_ids": [
+          "AM20"
+        ],
+        "date_as_recorded": "Undated; checked 2026-11-25",
+        "baseline_checked_on": "2026-11-25",
+        "evidence_category": "public primary-source fact",
+        "qualification": "No fresh buying event, eligible-unit count, technology gap or Dozer relationship was established. Facility existence alone warrants only initial research.",
+        "independently_validated_outcome": null
+      },
+      "reason_to_investigate": {
+        "text": "Keep as a site-level aggregates research candidate until a specific need is identified.",
+        "evidence_category": "Dave proposal"
+      },
+      "incumbent_systems": null,
+      "buying_roles": {
+        "confirmed_champion": null,
+        "confirmed_decision_authority": null,
+        "confirmed_veto_holders": null,
+        "proposed_role_mapping": {
+          "champion": "Project/site operational or safety sponsor",
+          "decision_authority": "Equipment/budget authority at the actual contracting or operating entity",
+          "potential_adoption_blockers": [
+            "Equipment owner or rental provider",
+            "Operators and field supervision",
+            "Procurement/legal",
+            "Data/privacy/security reviewers where applicable",
+            "Labor representatives where applicable"
+          ],
+          "evidence_category": "Dave proposal",
+          "qualification": "Role hypotheses only; no contacts, authority or participation verified."
+        }
+      },
+      "open_questions": [
+        "Can the site identify a recurring loading, haul or pedestrian workflow and an approved path for evaluation?",
+        "What is the verified eligible machine count, asset control and compatible configuration?",
+        "What buyer-agreed evidence would justify a funded next scope?"
+      ],
+      "next_action": {
+        "text": "Can the site identify a recurring loading, haul or pedestrian workflow and an approved path for evaluation?",
+        "owner": "Dave (proposed)",
+        "due_date": null,
+        "evidence_category": "Dave proposal"
+      },
+      "expansion_hypothesis": {
+        "text": "If one compatible workflow demonstrates sustained value and adoption, qualify a separately funded next cohort/site with confirmed authority, equipment suitability and installation capacity.",
+        "evidence_category": "Dave proposal",
+        "committed_units": null
+      },
+      "timing_trigger": null,
+      "initial_queue": {
+        "included": false,
+        "deduplicated_workstream_order": null,
+        "evidence_category": "Dave proposal",
+        "status": "earlier_reference_only",
+        "rationale": "Retained as an earlier research reference; no active priority or purchase probability assigned."
+      },
+      "readiness_status": "Unresolved - qualification required",
+      "eligible_unit_count": null,
+      "budget": null,
+      "qualified_opportunity_count": null,
+      "commercial_deduplication": {
+        "research_group_id": "research-acc-20",
+        "confirmed_purchasing_entity": null,
+        "related_account_ids": [],
+        "counting_rule": "Research records are not commercial opportunities; establish unique purchaser, agreement and physical units before aggregation."
+      },
+      "source_ids": [
+        "AM20"
+      ],
+      "audience": "Shared review of public research and proposed qualification questions."
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "D01",
+      "reference_ids": [
+        "D01",
+        "AM21"
+      ],
+      "title": "Dozer homepage",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Company marketing; product positioning, verticals and public customer story.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D02",
+      "reference_ids": [
+        "D02"
+      ],
+      "title": "Dozer product overview",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/product/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor-described capabilities; no independent technical performance validation.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D03",
+      "reference_ids": [
+        "D03",
+        "AM22"
+      ],
+      "title": "Dozer demo and pilot offer",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/demo/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Live page advertises $2,500 credited pilot, installation and $2.5M pre-seed. Search snapshots contained older copy; current page prioritized.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D04",
+      "reference_ids": [
+        "D04"
+      ],
+      "title": "Heavy civil use case",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/industries/heavy-civil/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Current page markets both safety and productivity. Marketing outcomes are not guaranteed results.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D05",
+      "reference_ids": [
+        "D05"
+      ],
+      "title": "Mining and landfill use case",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/industries/mining-landfill/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor-described addressable environments, not proof of customer-specific suitability.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D06",
+      "reference_ids": [
+        "D06"
+      ],
+      "title": "Terms of Service",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/terms-of-service/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-06-01",
+      "published_at": "2025-06-01",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Safety events are not guaranteed to be identified or alerted.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D07",
+      "reference_ids": [
+        "D07"
+      ],
+      "title": "Privacy Policy",
+      "publisher": "Dozer AI",
+      "url": "https://www.dozer.ai/privacy-policy/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-06-01",
+      "published_at": "2025-06-01",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Published data categories and customer notice responsibilities. Policy statement is not independent security certification.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D08",
+      "reference_ids": [
+        "D08"
+      ],
+      "title": "News and articles - Dozer incubator member item",
+      "publisher": "spARK Labs by ARK Invest",
+      "url": "https://sp-ark-labs.com/news-and-articles/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated index; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Primary incubator confirmation of Dozer membership; does not establish funding by ARK.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C01",
+      "reference_ids": [
+        "C01"
+      ],
+      "title": "Samsara for Equipment launch",
+      "publisher": "Samsara",
+      "url": "https://www.samsara.com/blog/an-industry-first-samsara-provides-ai-safety-to-forklifts-off-highway-equipment-and-airport-ground-support",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-11-12",
+      "published_at": "2026-11-12",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor announcement. Overlapping equipment safety and monitoring, not evidence of stereo-depth feature parity.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C02",
+      "reference_ids": [
+        "C02"
+      ],
+      "title": "AI at the Edge: Stopping Bridge Collisions",
+      "publisher": "Samsara engineering",
+      "url": "https://www.samsara.com/ca/blog/ai-at-the-edge-stopping-bridge-collisions",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-03-02",
+      "published_at": "2026-03-02",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Direct evidence of on-camera firmware processing and offline edge functionality.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C03",
+      "reference_ids": [
+        "C03"
+      ],
+      "title": "Presien partnership with Leica Geosystems",
+      "publisher": "Presien",
+      "url": "https://www.presien.com/articles/presien-x-leica-geosystems",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-06-11",
+      "published_at": "2025-06-11",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor-announced edge alerts plus cloud analytics in heavy equipment.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C04",
+      "reference_ids": [
+        "C04"
+      ],
+      "title": "Leica Xsight360 technical overview",
+      "publisher": "Leica Geosystems",
+      "url": "https://leica-geosystems.com/pl-pl/products/machine-control-systems/learning-hub/awareness-solutions/leica-xsight360/expert-insight-technical-overview",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Technical architecture and installation options; vendor primary source.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "A01",
+      "reference_ids": [
+        "A01",
+        "AM14"
+      ],
+      "title": "Behind the Wheel, Ahead of the Curve",
+      "publisher": "Kiewit",
+      "url": "https://www.kiewit.com/newsroom/behind-the-wheel-ahead-of-the-curve/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; describes Q3 2024 rollout and early-2025 plans",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Existing personnel-detection program; historical rollout plan does not prove current full installed base.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R01",
+      "reference_ids": [
+        "R01"
+      ],
+      "title": "Crash Preventability Determination Program",
+      "publisher": "Federal Motor Carrier Safety Administration",
+      "url": "https://www.fmcsa.dot.gov/crash-preventability-determination-program",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Updated 2024-12-10",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": "2024-12-10",
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Not-preventable crashes remain listed but are excluded from Crash Indicator calculations. Public crash records do not automatically establish fault or off-highway site risk.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "D09",
+      "reference_ids": [
+        "D09"
+      ],
+      "title": "Systems and Methods for Video Monitoring... US20260065680A1",
+      "publisher": "Original patent application via Google Patents",
+      "url": "https://patents.google.com/patent/US20260065680A1/en",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Published 2026-03-05",
+      "published_at": "2026-03-05",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Application publication only; displayed legal status is not a legal opinion or proof of grant.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C05",
+      "reference_ids": [
+        "C05"
+      ],
+      "title": "Blaxtair for OEMs",
+      "publisher": "Blaxtair",
+      "url": "https://blaxtair.com/en/oem",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor describes off-road industrial pedestrian detection.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C06",
+      "reference_ids": [
+        "C06"
+      ],
+      "title": "viMAC vehicle edge AI",
+      "publisher": "viAct",
+      "url": "https://www.viact.ai/vimac",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor-described system and machine use cases; regional availability and field maturity need validation.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C07",
+      "reference_ids": [
+        "C07"
+      ],
+      "title": "Introducing Driver i D-810",
+      "publisher": "Netradyne",
+      "url": "https://www.netradyne.com/blog/revolutionizing-fleet-safety-ai-introducing-the-driver-i-d-810",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-09-30",
+      "published_at": "2025-09-30",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Fleet edge/multi-camera product; do not equate highway-fleet suitability with excavator validation.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "C08",
+      "reference_ids": [
+        "C08"
+      ],
+      "title": "Introducing AI Multicam",
+      "publisher": "Samsara",
+      "url": "https://www.samsara.com/blog/introducing-ai-multicam-360-visibility-and-ai-beyond-the-dash-cam",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-07-14",
+      "published_at": "2025-07-14",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Vendor announcement of multi-camera visibility and pedestrian collision warning.",
+      "default_evidence_category": "company-advertised capability",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R02",
+      "reference_ids": [
+        "R02"
+      ],
+      "title": "Leading Indicators",
+      "publisher": "OSHA",
+      "url": "https://www.osha.gov/leading-indicators",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Safety measurement principles, not a Dozer evaluation.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R03",
+      "reference_ids": [
+        "R03"
+      ],
+      "title": "Program Evaluation and Improvement",
+      "publisher": "OSHA",
+      "url": "https://www.osha.gov/safety-management/program-evaluation",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Measurement/corrective action principles; proposed pilot design is our application.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R04",
+      "reference_ids": [
+        "R04"
+      ],
+      "title": "Revenue from Contracts with Customers - In Focus",
+      "publisher": "FASB",
+      "url": "https://storage.fasb.org/FIF%20ASU%202014-09%20Revenue%20from%20Contracts%20with%20Customers%20(Rev%206-3-20).pdf",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2014-05-28; revised 2020-06",
+      "published_at": "2014-05-28",
+      "publication_date_precision": "day",
+      "updated_at": "2020-06",
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "General revenue recognition principles; Dozer contract/accounting treatment not established.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R05",
+      "reference_ids": [
+        "R05"
+      ],
+      "title": "Tips for lowering your fuel costs",
+      "publisher": "Komatsu",
+      "url": "https://www.komatsu.com/en-us/blog/2022/tips-for-lowering-your-fuel-costs-even-when-prices-are-high",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2022-07-18",
+      "published_at": "2022-07-18",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Some idling is operationally necessary. Historical fuel prices and vendor averages not used as current inputs.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R06",
+      "reference_ids": [
+        "R06"
+      ],
+      "title": "Safety in Construction Robotics",
+      "publisher": "NIOSH / CDC",
+      "url": "https://www.cdc.gov/niosh/bulletin/2026/safety-in-construction-robotics.html",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-10-07",
+      "published_at": "2026-10-07",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Environmental/sensing limitations generally; not a test of Dozer.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R07",
+      "reference_ids": [
+        "R07",
+        "AM23"
+      ],
+      "title": "Fatal work injuries declined in 2024",
+      "publisher": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/opub/ted/2026/fatal-work-injuries-declined-in-2024.htm",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-04-28",
+      "published_at": "2026-04-28",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "1,034 private construction deaths / 5,070 total; different from occupational-category counts.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R08",
+      "reference_ids": [
+        "R08",
+        "AM24"
+      ],
+      "title": "Construction Disconnected",
+      "publisher": "PlanGrid / FMI (hosted by Autodesk)",
+      "url": "https://www.autodesk.com/blogs/construction/wp-content/uploads/2023/03/Construction_Disconnected.pdf",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2018; survey April 2018",
+      "published_at": "2018",
+      "publication_date_precision": "year",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "599 survey participants; 35% non-optimal professional time, not machine idle telemetry or Dozer savings.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R09",
+      "reference_ids": [
+        "R09",
+        "AM29"
+      ],
+      "title": "Backing Safety Solutions",
+      "publisher": "OSHA",
+      "url": "https://www.osha.gov/preventing-backovers/solutions",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Technology guidance, not a mandate or a universal rule about observer replacement.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R10",
+      "reference_ids": [
+        "R10"
+      ],
+      "title": "MEDDPICC methodology",
+      "publisher": "MEDDICC",
+      "url": "https://meddicc.com/meddpicc-sales-methodology-and-process",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Framework definition, not a measured Dozer conversion result.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "R11",
+      "reference_ids": [
+        "R11"
+      ],
+      "title": "Command of the Message FAQ",
+      "publisher": "Force Management",
+      "url": "https://www.forcemanagement.com/approach/faq",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Framework owner definition, not proof of guaranteed effectiveness.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM01",
+      "reference_ids": [
+        "AM01"
+      ],
+      "title": "Louisiana LNG",
+      "publisher": "Bechtel",
+      "url": "https://www.bechtel.com/projects/louisiana-lng/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official current project description. Confirms EPC role and field technology activity; does not identify Dozer or establish commercial deal values.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM02",
+      "reference_ids": [
+        "AM02"
+      ],
+      "title": "United Rentals Announces Telematics Integration with Procore to Expand Equipment Visibility for Customers",
+      "publisher": "United Rentals",
+      "url": "https://investor-relations.unitedrentals.com/press-releases/press-releases-details/2026/United-Rentals-Announces-Telematics-Integration-with-Procore-to-Expand-Equipment-Visibility-for-Customers/default.aspx",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-02-26",
+      "published_at": "2026-02-26",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Primary announcement of existing equipment-data ecosystem; no Dozer partnership claim.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM03",
+      "reference_ids": [
+        "AM03"
+      ],
+      "title": "Equipment Fleet Manager - Construction Equipment & Capital Assets",
+      "publisher": "Mortenson",
+      "url": "https://www.mortenson.com/careers/equipment-solutions/equipment-fleet-manager-construction-equipment-capital-assets-24549",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated posting; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Supports equipment decision functions and stakeholders. Does not establish a hire, vacancy timing or Dozer budget.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM04",
+      "reference_ids": [
+        "AM04"
+      ],
+      "title": "Walbridge Is Building the Largest Project in Its 110-Year History",
+      "publisher": "Walbridge",
+      "url": "https://www.walbridge.com/about/news-events/news-item/walbridge-is-building-the-largest-project-in-its-110-year-history-right-here-in-michigan/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-05-05",
+      "published_at": "2026-05-05",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Public active project relevance; project size is not eligible equipment count or software budget.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM05",
+      "reference_ids": [
+        "AM05"
+      ],
+      "title": "MasTec Reports Third Quarter 2026 Results and Updates Full Year 2026 Financial Guidance",
+      "publisher": "MasTec",
+      "url": "https://investors.mastec.com/news-releases/news-release-details/mastec-reports-third-quarter-2026-results-and-updates-full-year",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-10-29",
+      "published_at": "2026-10-29",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Primary segment description. Parent-company activity does not establish a specific operating-site need, eligible equipment count or purchase intent.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM06",
+      "reference_ids": [
+        "AM06"
+      ],
+      "title": "Self-Perform",
+      "publisher": "JE Dunn Construction",
+      "url": "https://jedunn.com/services/self-perform/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Public self-perform capabilities; numeric workforce/volume metrics on page refer to 2024.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM07",
+      "reference_ids": [
+        "AM07"
+      ],
+      "title": "Equipment Specialist - Construction",
+      "publisher": "Black & Veatch Family of Companies",
+      "url": "https://careers.bv.com/job/Garner-Equipment-Specialist-Construction-NC-27529/1453920633/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-11-03",
+      "published_at": "2026-11-03",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official role describes equipment receiving, rentals, returns, maintenance and uptime; not evidence of Dozer budget.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM08",
+      "reference_ids": [
+        "AM08"
+      ],
+      "title": "Zion Landfill Community Information",
+      "publisher": "GFL Environmental",
+      "url": "https://gflenv.com/zion/zion-landfill-community-info/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated page; 2026 planned works; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Primary-source search index was readable; direct open returned 403. Listed works are planned, explicitly not guaranteed.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM09",
+      "reference_ids": [
+        "AM09"
+      ],
+      "title": "Granite Awarded SR 202 Widening and Trestle Replacement Project",
+      "publisher": "Granite Construction",
+      "url": "https://www.graniteconstruction.com/newsroom/granite-awarded-sr-202-widening-and-trestle-replacement-project",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-10-27",
+      "published_at": "2026-10-27",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Awarded project; Q4 2026 start and Q4 2027 completion are expectations, not verified actual milestones.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM10",
+      "reference_ids": [
+        "AM10"
+      ],
+      "title": "FlatironDragados-Led Joint Venture Begins Work on Anderson Dam Seismic Retrofit Project",
+      "publisher": "FlatironDragados",
+      "url": "https://www.fdcorp.com/en/news/dams/2026/flatirondragados-led-joint-venture-begins-work-on-anderson-dam-seismic-retrofit-project",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-08-20",
+      "published_at": "2026-08-20",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Title says begins work; body puts physical retrofit construction in early 2027. Same JV project as Sukut account.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM11",
+      "reference_ids": [
+        "AM11"
+      ],
+      "title": "Skanska replaces North Station Draw One Bridge in Massachusetts for USD 1 billion",
+      "publisher": "Skanska",
+      "url": "https://www.skanska.com/group/en/media/press-releases/2026/skanska-replaces-north-station-draw-one-bridge-in-massachusetts-usa-for-usd-1-billion-about-sek-9.3-billion",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026; Q2 order booking; publication day not rendered",
+      "published_at": "2026",
+      "publication_date_precision": "year",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official contract release; planned May 2026 commencement and fall 2032 completion, not proof of current phase.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM12",
+      "reference_ids": [
+        "AM12"
+      ],
+      "title": "Walsh Kokosing Design-Build Team breaks ground on Brent Spence Bridge Corridor Project",
+      "publisher": "The Walsh Group",
+      "url": "https://www.walshgroup.com/news/2026/walshkokosingdesignbuildteambreaksgroundonbrentspencebridgecorridorproject.html",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-05",
+      "published_at": "2026-05",
+      "publication_date_precision": "month",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official groundbreaking and early field work; project/JV authority must be qualified.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM13",
+      "reference_ids": [
+        "AM13"
+      ],
+      "title": "SH 99 Grand Parkway Segment B-1 FAQ",
+      "publisher": "Texas Department of Transportation",
+      "url": "https://www.txdot.gov/sh99-segment-b1/project/faq.html",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; describes July 2026 contract award; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Current owner FAQ distinguishes April selection and July 2026 contract award; it anticipates construction in 2027 and completion in 2032. Supersedes older June hearing timing. No Dozer purchasing intent.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM15",
+      "reference_ids": [
+        "AM15"
+      ],
+      "title": "TxDOT I-20 Improvements",
+      "publisher": "Sundt",
+      "url": "https://www.sundt.com/projects/txdot-i-20-improvements/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official page labels project in progress; current remaining work fronts require confirmation.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM16",
+      "reference_ids": [
+        "AM16"
+      ],
+      "title": "Sukut Construction to Deliver Anderson Dam Seismic Retrofit Project as Part of FlatironDragados-Led Joint Venture",
+      "publisher": "Sukut Construction",
+      "url": "https://www.sukut.com/newsroom/company-news/sukut-construction-to-deliver-1-9-billion-anderson-dam-seismic-retrofit-project-as-part-of-flatirondragados-led-joint-venture/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-08-20",
+      "published_at": "2026-08-20",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Same Anderson Dam project as AM10. Do not count twice in opportunity or equipment forecasts.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM17",
+      "reference_ids": [
+        "AM17"
+      ],
+      "title": "Zachry Construction Corporation Enters Oklahoma with Roosevelt Bridge Replacement",
+      "publisher": "Zachry Construction Corporation",
+      "url": "https://www.zachryconstructioncorp.com/zachry-construction-corporation-enters-oklahoma-with-roosevelt-bridge-replacement/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-04-28",
+      "published_at": "2026-04-28",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Identifies Zachry Construction/Traylor Bros. JV. Distinguish this entity from other Zachry businesses.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM18",
+      "reference_ids": [
+        "AM18"
+      ],
+      "title": "Innovation",
+      "publisher": "Allan Myers",
+      "url": "https://www.allanmyers.com/about/innovation/",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Company-reported camera and plant imaging deployments. These descriptions do not establish a current unserved need or purchase intent.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM19",
+      "reference_ids": [
+        "AM19"
+      ],
+      "title": "Shift by shift, decision by decision",
+      "publisher": "Martin Marietta",
+      "url": "https://www.martinmarietta.com/news/shift-by-shift-decision-by-decision",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2025-06-27",
+      "published_at": "2025-06-27",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Public safety priority involving mobile equipment; dated relevance, not current procurement intent.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM20",
+      "reference_ids": [
+        "AM20"
+      ],
+      "title": "Conroe Yard",
+      "publisher": "Vulcan Materials",
+      "url": "https://www.vulcanmaterials.com/construction-materials/facilities/conroe-yard",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Undated; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official facility directory verifies an aggregates yard; no public machine count, installation plan or purchase signal established.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM25",
+      "reference_ids": [
+        "AM25"
+      ],
+      "title": "Safety Program for Surface Mobile Equipment - final rule",
+      "publisher": "MSHA / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2023/12/20/2023-27640/safety-program-for-surface-mobile-equipment",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2023-12-20; effective 2024-01-19; compliance 2024-07-17",
+      "published_at": "2023-12-20",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": "2024-01-19",
+      "compliance_at": "2024-07-17",
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Official agency rulemaking: written safety program and technology evaluation. Does not require purchase of Dozer or a particular AI camera.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM26",
+      "reference_ids": [
+        "AM26"
+      ],
+      "title": "30 CFR 56.23003 - Requirements for written safety program",
+      "publisher": "eCFR / Office of the Federal Register",
+      "url": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-K/part-56/subpart-T/section-56.23003",
+      "url_origin": "public source register",
+      "publication_or_update_label": "Current text displayed through 2026-11-23; checked 2026-11-25",
+      "published_at": null,
+      "publication_date_precision": null,
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": "2026-11-23",
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Requires identifying feasible technologies and evaluating adoption for applicable surface metal/nonmetal mines; no named vendor mandate.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM27",
+      "reference_ids": [
+        "AM27"
+      ],
+      "title": "Rental Service Terms - US",
+      "publisher": "United Rentals",
+      "url": "https://www.unitedrentals.com/legal/rental-service-terms-us",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-08-18",
+      "published_at": "2026-08-18",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Sections 30.12 and 31 address customer cameras/telematics, consent, data and application restrictions. Actual negotiated agreements and equipment scope require review.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM28",
+      "reference_ids": [
+        "AM28"
+      ],
+      "title": "Permissible methods of operating trucks in reverse on construction sites",
+      "publisher": "Occupational Safety and Health Administration",
+      "url": "https://www.osha.gov/laws-regs/standardinterpretations/2010-03-02",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2010-03-02",
+      "published_at": "2010-03-02",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Explains specific unobstructed-view camera circumstances. Does not establish blanket spotter elimination or approval of Dozer.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "public research baseline",
+      "superseded_by": [],
+      "last_checked_on": "2026-11-25"
+    },
+    {
+      "source_id": "AM30",
+      "reference_ids": [
+        "AM30"
+      ],
+      "title": "SH 99 Grand Parkway Segment B-1 public hearing",
+      "publisher": "Texas Department of Transportation",
+      "url": "https://www.txdot.gov/projects/hearings-meetings/houston/2026/sh99-grand-parkway-segment-b-1-062226.html",
+      "url_origin": "public source register",
+      "publication_or_update_label": "2026-06-22 hearing materials",
+      "published_at": "2026-06-22",
+      "publication_date_precision": "day",
+      "updated_at": null,
+      "effective_at": null,
+      "compliance_at": null,
+      "version_through": null,
+      "last_checked_by_audit": "2026-11-25",
+      "event_date": null,
+      "qualification": "Historical scheduling assumption, superseded by current FAQ AM13. June materials anticipated late-2026 construction; use AM13 anticipated 2027 start and 2032 completion for current planning.",
+      "default_evidence_category": "public primary-source fact",
+      "independently_opened_in_this_task": false,
+      "new_web_verification_date": null,
+      "access_scope": "public source link",
+      "status": "superseded for current SH 99 timing",
+      "superseded_by": [
+        "AM13"
+      ],
+      "last_checked_on": "2026-11-25"
+    }
+  ],
+  "research_checked_on": "2026-11-25",
+  "sharing_revision_date": "2026-12-01"
+}

@@ -1,0 +1,6 @@
+DOZER PRESENTATION EDITION - DECEMBER 1, 2026
+
+Four-page new-customer presentation with supporting tools.
+Research profiles are proposed prospects, not confirmed leads. Pricing and production figures are clearly labeled planning assumptions.
+Application data is embedded in preview.html. No external fonts, analytics or application services are required. Research websites require internet access. Form edits stay in memory and reset on reload.
+The Sources page and citation controls have been removed. Practical research websites remain on the targeting page.
