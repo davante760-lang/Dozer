@@ -5,7 +5,7 @@ Four-page new-customer presentation with supporting tools.
 All 12 logo images loaded and all 12 company dialogs opened and closed in the browser.
 Verified a profile can reopen directly from its shareable URL.
 Reviewed the targeting overview and company-detail layouts at the normal browser viewport.
-Verified application syntax and all 24 model/production tests passed.
+Verified application syntax and all 25 model/production tests passed.
 Research profiles are proposed prospects, not confirmed leads.
 Injury rates come from company-wide reports, not matched OSHA establishment records.
 Pricing and production figures are clearly labeled planning assumptions.
@@ -13,3 +13,8 @@ Application data, logos and styles are embedded in preview.html. No server is ne
 Research websites require internet access. Form edits reset on reload.
 The separate Sources page remains removed. Research details are available inside each company profile.
 No private interview or audit references are included in the presentation.
+
+Sales-goal update: verified eight new customers in Year 1 and twelve additional in Year 2.
+Recalculated 60/180 kits, hardware, software, and year-end run rates.
+Browser verified goal/slower-sales switching and all 34 goal order records loading into the calculator.
+Independent checks cover original slower-sales totals, repeat-order timing, and orders moving outside the 24-month window.
