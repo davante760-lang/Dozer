@@ -1,6 +1,15 @@
 DOZER PRESENTATION EDITION - DECEMBER 1, 2026
 
 Four-page new-customer presentation with supporting tools.
-Research profiles are proposed prospects, not confirmed leads. Pricing and production figures are clearly labeled planning assumptions.
-Application data is embedded in preview.html. No external fonts, analytics or application services are required. Research websites require internet access. Form edits stay in memory and reset on reload.
-The Sources page and citation controls have been removed. Practical research websites remain on the targeting page.
+12 researched company profiles, grouped across four targeting approaches.
+All 12 logo images loaded and all 12 company dialogs opened and closed in the browser.
+Verified a profile can reopen directly from its shareable URL.
+Reviewed the targeting overview and company-detail layouts at the normal browser viewport.
+Verified application syntax and all 24 model/production tests passed.
+Research profiles are proposed prospects, not confirmed leads.
+Injury rates come from company-wide reports, not matched OSHA establishment records.
+Pricing and production figures are clearly labeled planning assumptions.
+Application data, logos and styles are embedded in preview.html. No server is needed.
+Research websites require internet access. Form edits reset on reload.
+The separate Sources page remains removed. Research details are available inside each company profile.
+No private interview or audit references are included in the presentation.

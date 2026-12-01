@@ -1,76 +1,70 @@
+import {targetGroups,targetCompanies} from './targets.js';
+
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const value = (v, fallback='Not confirmed') => esc(v ?? fallback);
-const shortName = a => a.entity.replace(' (possible route: Overland Contracting)', '');
-const state = {search:'',segment:'all',relationship:'Proposed',readiness:'all',incumbent:'all',sort:'name',queue:false,explorerOpen:false};
-function list(items) { return `<ul class="research-list">${items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`; }
-function profileHTML(a,data) {
-  const r=a.buying_roles.proposed_role_mapping, stage=a.current_relationship_stage;
-  return `<div class="research-dialog-head"><div><p class="eyebrow">Earlier research · ${esc(a.relationship_source)}</p><h2 id="account-dialog-title">${esc(shortName(a))}</h2><p class="research-muted">${esc(a.segment.label)}</p></div><button type="button" class="btn subtle research-close" data-close aria-label="Close account profile">Close</button></div>
-  <div class="research-dialog-body"><div class="research-tags"><span class="chip muted">Earlier research</span><span class="chip muted">Qualification unresolved</span></div>
-  <p class="research-small">Historical research for reference. These earlier next steps are not the current new-customer recommendation.</p><section class="research-next"><p class="eyebrow">Earlier proposed next step</p><h3>${esc(a.reason_to_investigate.text)}</h3><p>${esc(a.next_action.text)}</p><p class="research-small">Proposed owner: ${esc(a.next_action.owner)} · Date: ${value(a.next_action.due_date,'To agree')}</p></section>
-  <section class="research-detail-section"><h3>Relationship and scope</h3><p>${esc(stage.description)}</p><p class="research-provenance">Public company research. A customer relationship and purchasing intent are not confirmed.</p>
-  ${a.workstreams?`<div class="research-role-grid">${a.workstreams.map(w=>`<div class="research-role"><h4>${esc(w.type)}</h4><p>${esc(w.status)}</p><p class="research-small">Committed units: ${value(w.committed_units,'Not provided')}</p></div>`).join('')}</div>`:''}
-  <dl class="research-facts"><div><dt>Site / project relevance</dt><dd>${value(a.relevant_operating_site_or_project.description,'Site to qualify')}<small>${esc(a.relevant_operating_site_or_project.qualification)}</small></dd></div><div><dt>Equipment / use case to investigate</dt><dd>${esc(a.equipment_or_use_case.proposed_discovery_focus)}<small>Dave proposal · eligible equipment not confirmed.</small></dd></div><div><dt>Incumbent systems</dt><dd>${value(a.incumbent_systems?.description,'Unknown. No absence of incumbent coverage is implied.')}${a.incumbent_systems?.coverage?`<small>${esc(a.incumbent_systems.coverage)}</small>`:''}</dd></div></dl></section>
-  <section class="research-detail-section"><h3>Why I researched this company</h3><p>${esc(a.dated_public_evidence.text)}</p><p class="research-provenance">${esc(a.dated_public_evidence.date_as_recorded)} · Checked ${esc(a.dated_public_evidence.baseline_checked_on)}</p><div class="research-boundary">${esc(a.dated_public_evidence.qualification)}</div></section>
-  <section class="research-detail-section"><h3>Who needs to be involved</h3><p class="research-small">Proposed roles to verify. No named contacts, authority or participation are confirmed.</p><div class="research-role-grid"><div class="research-role"><h4>Champion</h4><p>${esc(r.champion)}</p><p class="research-small">Confirmed: ${value(a.buying_roles.confirmed_champion)}</p></div><div class="research-role"><h4>Decision authority</h4><p>${esc(r.decision_authority)}</p><p class="research-small">Confirmed: ${value(a.buying_roles.confirmed_decision_authority)}</p></div><div class="research-role"><h4>Potential adoption blockers</h4>${list(r.potential_adoption_blockers)}<p class="research-small">Confirmed: ${value(a.buying_roles.confirmed_veto_holders)}</p></div></div></section>
-  <section class="research-detail-section"><h3>Timing and open questions</h3><p>${value(a.timing_trigger?.description,'No verified timing trigger established.')}</p>${a.timing_trigger?`<p class="research-provenance">${esc(a.timing_trigger.evidence_status)}<br/>${esc(a.timing_trigger.qualification)}</p>`:''}<p class="research-small">Verified purchase decision date: ${value(a.timing_trigger?.verified_purchase_decision_date)}</p>${list(a.open_questions)}</section>
-  <section class="research-detail-section"><h3>What could earn expansion</h3><p>${esc(a.expansion_hypothesis.text)}</p><p class="research-provenance">Dave proposal · no committed expansion units supplied.</p><div class="research-boundary"><strong>Counting boundary</strong><p>${esc(a.commercial_deduplication.counting_rule)}</p>${a.commercial_deduplication.related_account_ids.length?`<p>Related profile: ${esc(a.commercial_deduplication.related_account_ids.map(id=>shortName(data.accounts.accounts.find(x=>x.account_id===id))).join(', '))}</p>`:''}</div></section>
+const list = items => `<ul>${items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>`;
+
+function companyButton(company) {
+  return `<button type="button" class="target-company" data-company="${esc(company.id)}" aria-haspopup="dialog" aria-label="Why I would target ${esc(company.name)}"><span class="target-logo ${company.logoTheme==='dark'?'target-logo-dark':''}"><img src="${esc(company.logo)}" alt="" loading="eager"></span><span class="target-company-name">${esc(company.name)}</span></button>`;
+}
+
+function rateComparison(company) {
+  if (!company.rate) return '';
+  const rate = company.rate;
+  const maximum = Math.max(1, Math.ceil(Math.max(rate.earlier, rate.later)));
+  return `<section class="target-rate"><div class="target-section-heading"><h3>The change in reported rates</h3><span>Company reports</span></div><p>Recordable incidents per 200,000 hours worked.</p><div class="target-rate-rows">${[[rate.earlierYear,rate.earlier],[rate.laterYear,rate.later]].map(([year,number])=>`<div class="target-rate-row"><span>${esc(year)}</span><div class="target-rate-track"><span style="width:${100 * number / maximum}%"></span></div><strong>${Number(number).toFixed(2)}</strong></div>`).join('')}</div><div class="target-rate-scale"><span>0</span><span>${maximum.toFixed(2)}</span></div><p class="target-rate-scope">${esc(rate.scope)}. These are not matched OSHA jobsite records.</p></section>`;
+}
+
+function profileHTML(company) {
+  return `<div class="target-dialog-top"><div class="target-dialog-brand"><span class="target-dialog-logo ${company.logoTheme==='dark'?'target-logo-dark':''}"><img src="${esc(company.logo)}" alt=""></span><div><p class="eyebrow">${esc(company.tag)}</p><h2 id="target-dialog-title">${esc(company.name)}</h2><p class="target-region">${esc(company.region)}</p></div></div><button type="button" class="btn subtle" data-close-target aria-label="Close company details">Close</button></div>
+  <div class="target-dialog-content"><p class="target-summary">${esc(company.summary)}</p>
+  ${rateComparison(company)}
+  <div class="target-facts">${company.facts.map(fact=>`<section><span class="target-fact-label">${esc(fact.label)}</span><strong>${esc(fact.value)}</strong><p>${esc(fact.detail)}</p>${fact.date?`<small>${esc(fact.date)}</small>`:''}</section>`).join('')}</div>
+  <section class="target-detail-section"><h3>Why I would target them</h3><p>${esc(company.why)}</p></section>
+  <div class="target-conversation"><section><h3>Who I would approach</h3>${list(company.buyers)}</section><section><h3>How I would start</h3><blockquote>“${esc(company.opener)}”</blockquote></section></div>
+  <section class="target-next-step"><span>My next step</span><p>${esc(company.nextStep)}</p></section>
+  <p class="target-caveat"><strong>Still to confirm:</strong> ${esc(company.caveat)}</p>
+  <details class="target-reading"><summary>Read the details</summary><div><p class="target-reading-note">Public company information checked December 1, 2026.</p>${company.links.map(link=>`<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(link.label)}</span><small>${esc(link.date)}</small></a>`).join('')}</div></details>
   </div>`;
 }
 
-
-function focusHTML() {
-  return `<section class="account-deck-grid account-netnew-grid" aria-label="Four ways to find new customers">
-    <article class="account-deck-card"><h2>Find companies like Dozer’s customers.</h2><p>Learn why Dozer’s customers bought. Find new companies with similar equipment, work and reasons to buy.</p></article>
-    <article class="account-deck-card"><h2>Already using AI for safety.</h2><p>Look for companies using AI safety cameras in fleets or warehouses. Then ask whether they need similar help on jobsites.</p></article>
-    <article class="account-deck-card"><h2>New leaders or new owners.</h2><p>Look for a new safety or operations leader, or a company that bought another business or was acquired. Ask what needs to change.</p></article>
-    <article class="account-deck-card"><h2>Rising reported injury rates.</h2><p>Use annual OSHA data to find increases at the same company locations. Compare rates, not just counts, then ask what’s happening.</p><a class="account-signal-source" href="https://www.osha.gov/itadata" target="_blank" rel="noopener noreferrer">OSHA annual injury data</a></article>
-  </section><p class="account-netnew-priority">I’d start with companies that match Dozer’s customers and have a clear reason to act.</p>`;
-}
-
-export function mountAccounts(root,data) {
-  const routeQuery=new URLSearchParams(window.location.hash.split('?')[1] || '');
-  if(routeQuery.get('explore')==='1') state.explorerOpen=true;
-  const accounts=data.accounts.accounts.filter(a=>a.relationship_source==='Proposed');
-  const segments=[...new Set(accounts.map(a=>a.segment.label))].sort();
-  root.innerHTML=`<div class="research-page account-deck"><header class="page-heading"><p class="eyebrow">New customers only</p><h1>Four ways I’d find new customers.</h1></header>
-  ${focusHTML()}
-  <details class="account-signal-research"><summary>Where I’d research these signals</summary><ol><li><strong>Similar companies:</strong> ask the Dozer team why recent customers bought: the problem, equipment, buyer and reason they acted then. Look for the same pattern at new companies.</li><li><strong>Camera users:</strong> review <a href="https://www.samsara.com/customers/rasmussen-group" target="_blank" rel="noopener noreferrer">fleet-camera customer stories</a> and <a href="https://www.protex.ai/industries/ai-warehouse-safety" target="_blank" rel="noopener noreferrer">warehouse safety systems</a>. Adoption or vendor claims give me questions to ask; a jobsite gap still needs confirmation.</li><li><strong>Business changes:</strong> read company announcements about new leaders and acquisitions. Look at both the acquiring and acquired company. A new leader or owner is a reason to ask about priorities, not proof of budget.</li><li><strong>Safety records:</strong> use <a href="https://www.osha.gov/itadata" target="_blank" rel="noopener noreferrer">annual OSHA 300A data</a> for year-to-year injury rates. Compare the same locations across years and account for hours worked. The latest annual file is 2025; compare it with 2024. Construction is industry code 23. Not every company or jobsite is covered. <a href="https://www.osha.gov/ords/imis/establishment.html" target="_blank" rel="noopener noreferrer">Inspection and citation records</a> provide different context, not an injury trend. <a href="https://www.osha.gov/severe-injury-reports" target="_blank" rel="noopener noreferrer">Severe-injury reports</a> cover federal OSHA locations, exclude fatalities and are not a full injury count. These records do not show every near miss or prove a company wants to buy.</li></ol></details>
-  <details class="research-explorer-disclosure" ${state.explorerOpen?'open':''}><summary><span><strong>Earlier research: 12 candidate companies</strong><small>Background only, not today’s target recommendations</small></span><span class="research-disclosure-label">Optional detail</span></summary><div class="research-explorer-context"><p><strong>12 earlier research candidates, retained for reference.</strong> These are not confirmed leads or today’s ranked targets. I would check each against the four approaches above before outreach.</p></div>
-  <section class="panel research-explorer" aria-label="Account explorer"><div class="research-filter-top"><label class="field research-search"><span>Search accounts</span><input type="search" id="account-search" placeholder="Company, project, use case…" value="${esc(state.search)}" autocomplete="off"></label></div>
-  <div class="research-filter-grid"><label class="field"><span>Segment</span><select id="account-segment"><option value="all">All segments</option>${segments.map(s=>`<option ${state.segment===s?'selected':''} value="${esc(s)}">${esc(s)}</option>`).join('')}</select></label><label class="field"><span>Evidence / readiness</span><select id="account-readiness"><option value="all">All evidence states</option><option value="unresolved">Qualification unresolved</option><option value="identity">Identity needs confirmation</option><option value="timing">Timing evidence available</option></select></label><label class="field"><span>Incumbent coverage</span><select id="account-incumbent"><option value="all">All coverage</option><option value="described">Systems described</option><option value="unknown">Unknown coverage</option><option value="absent">Confirmed absent</option></select></label><label class="field"><span>Sort by</span><select id="account-sort"><option value="name">Company A–Z</option><option value="date">Newest background date</option></select></label></div>
-  <div class="research-result-bar"><p id="account-count" role="status" aria-live="polite"></p><button type="button" class="btn subtle" id="account-reset">Clear filters</button></div><div id="account-results"></div></section>
-  </details>
-  <dialog class="research-dialog" aria-labelledby="account-dialog-title"></dialog></div>`;
-  for(const name of ['readiness','incumbent','sort']) root.querySelector(`#account-${name}`).value=state[name];
-  const results=root.querySelector('#account-results'),dialog=root.querySelector('dialog');
-  let opener=null;
-  dialog.addEventListener('click',e=>{ if(e.target.closest('[data-close]')||e.target===dialog) dialog.close(); });
-  dialog.addEventListener('close',()=>{ document.body.classList.remove('research-modal-open'); opener?.focus(); });
-  root.querySelector('.research-page').addEventListener('click',e=>{
-    const button=e.target.closest('[data-account]'); if(!button)return;
-    const account=accounts.find(a=>a.account_id===button.dataset.account); if(!account)return;
-    opener=button; dialog.innerHTML=profileHTML(account,data); dialog.showModal(); document.body.classList.add('research-modal-open'); dialog.scrollTop=0;
+export function mountAccounts(root) {
+  root.innerHTML = `<div class="target-page"><header class="target-heading"><p class="eyebrow">New customers only</p><h1>Four ways I’d find new customers.</h1><p>Click a company to see why I would target it.</p></header><section class="target-groups" aria-label="Four ways to find new customers">${targetGroups.map(group=>`<article class="target-group" data-target-group="${esc(group.id)}"><div class="target-group-intro"><h2>${esc(group.title)}</h2><p>${esc(group.description)}</p></div><div class="target-company-list">${targetCompanies.filter(company=>company.group===group.id).map(companyButton).join('')}</div>${group.note?`<p class="target-group-note">${esc(group.note)}</p>`:''}${group.id==='rates'?'<a class="target-method-link" href="https://www.osha.gov/itadata" target="_blank" rel="noopener noreferrer">OSHA annual injury data</a>':''}</article>`).join('')}</section><p class="target-shared-note">Research candidates. I’d check Dozer’s customer list before outreach.</p><dialog class="target-dialog" aria-labelledby="target-dialog-title"></dialog></div>`;
+  const dialog = root.querySelector('.target-dialog');
+  let opener = null;
+  let activeHash = null;
+  let disposed = false;
+  const close = () => { if(dialog.open) dialog.close(); };
+  const open = (company, button) => {
+    opener = button || root.querySelector(`[data-company="${company.id}"]`);
+    dialog.innerHTML = profileHTML(company);
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    document.body.classList.add('research-modal-open');
+    activeHash=`#accounts?company=${encodeURIComponent(company.id)}`;
+    history.replaceState(history.state,'',activeHash);
+    dialog.querySelector('[data-close-target]').focus({preventScroll:true});
+  };
+  root.querySelector('.target-groups').addEventListener('click',event=>{
+    const button=event.target.closest('[data-company]');
+    if(!button)return;
+    const company=targetCompanies.find(item=>item.id===button.dataset.company);
+    if(company)open(company,button);
   });
-  const pubDate=a=>{const s=data.evidence.records.find(s=>s.reference_ids.includes(a.dated_public_evidence.source_ids[0]));return s?.published_at||s?.updated_at||'';};
-  function draw(){
-    const query=state.search.trim().toLowerCase();
-    let matches=accounts.filter(a=> (!query||JSON.stringify([a.entity,a.relevant_operating_site_or_project,a.equipment_or_use_case,a.next_action,a.reason_to_investigate]).toLowerCase().includes(query))&&(!state.queue||a.initial_queue.included)&&(state.segment==='all'||a.segment.label===state.segment)&&(state.relationship==='all'||a.relationship_source===state.relationship)&&(state.readiness==='all'||state.readiness==='unresolved'||state.readiness==='identity'&&!a.entity_identity_confirmed||state.readiness==='timing'&&a.timing_trigger!==null)&&(state.incumbent==='all'||state.incumbent==='described'&&a.incumbent_systems!==null||state.incumbent==='unknown'&&a.incumbent_systems===null));
-    matches.sort((a,b)=>state.sort==='name'?shortName(a).localeCompare(shortName(b)):state.sort==='date'?(pubDate(b).localeCompare(pubDate(a))||a.entity.localeCompare(b.entity)):((a.initial_queue.included?0:1)-(b.initial_queue.included?0:1)|| (a.initial_queue.deduplicated_workstream_order??99)-(b.initial_queue.deduplicated_workstream_order??99)||a.account_id.localeCompare(b.account_id)));
-    root.querySelector('#account-count').textContent=`${matches.length} of ${accounts.length} research profiles`;
-    if(!matches.length){results.innerHTML='<div class="empty"><h3>No profiles match these filters.</h3><p>Try a wider search or clear the filters. Unknown incumbent coverage does not mean no incumbent.</p><button class="btn" type="button" data-clear-results>Clear filters</button></div>'; results.querySelector('[data-clear-results]').onclick=reset;return;}
-    results.innerHTML=`<div class="research-table-head" aria-hidden="true"><span>Account / context</span><span>Earlier research rationale</span><span>Relationship evidence</span></div><div class="research-account-list">${matches.map(a=>`<article class="research-account-row"><div><div class="research-tags"><span class="research-reserve-label">EARLIER RESEARCH</span>${a.commercial_deduplication.related_account_ids.length?'<span class="research-reserve-label">SHARED JV</span>':''}</div><h2><button type="button" class="research-account-name" data-account="${esc(a.account_id)}">${esc(shortName(a))}</button></h2><p class="research-small">${value(a.relevant_operating_site_or_project.description,'Site / project to qualify')}</p><span class="research-inline-source">${esc(a.dated_public_evidence.date_as_recorded)}</span></div><div><p>${esc(a.reason_to_investigate.text)}</p><span class="research-proposal">Dave proposal</span></div><div><span class="chip muted">Public research candidate</span><p class="research-small">${esc(a.current_relationship_stage.description)}</p></div></article>`).join('')}</div>`;
-  }
-  function reset(){Object.assign(state,{search:'',segment:'all',relationship:'Proposed',readiness:'all',incumbent:'all',sort:'name',queue:false}); for(const key of ['search','segment','readiness','incumbent','sort'])root.querySelector(`#account-${key}`).value=state[key];draw();}
-  root.querySelector('#account-search').addEventListener('input',e=>{state.search=e.target.value;draw();});
-  for(const key of ['segment','readiness','incumbent','sort'])root.querySelector(`#account-${key}`).addEventListener('change',e=>{state[key]=e.target.value;draw();});
-  root.querySelector('#account-reset').onclick=reset;
-  const disclosure=root.querySelector('.research-explorer-disclosure');
-  disclosure.addEventListener('toggle',()=>{state.explorerOpen=disclosure.open;});
-  root.querySelector('[data-open-explorer]')?.addEventListener('click',()=>{
-    disclosure.open=true;state.explorerOpen=true;
-    disclosure.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
-    root.querySelector('#account-search').focus({preventScroll:true});
+  dialog.addEventListener('click',event=>{
+    if(event.target.closest('[data-close-target]'))return close();
+    if(event.target!==dialog)return;
+    const bounds=dialog.getBoundingClientRect();
+    if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)close();
   });
-  draw();
+  dialog.addEventListener('close',()=>{
+    document.body.classList.remove('research-modal-open');
+    if(disposed)return;
+    if(location.hash===activeHash)history.replaceState(history.state,'','#accounts');
+    activeHash=null;
+    if(opener?.isConnected)opener.focus({preventScroll:true});
+  });
+  const selected = new URLSearchParams(location.hash.split('?')[1]||'').get('company');
+  const selectedCompany = targetCompanies.find(company=>company.id===selected);
+  if(selectedCompany)open(selectedCompany);
+  return () => {disposed=true;close();document.body.classList.remove('research-modal-open');};
 }

@@ -2,11 +2,17 @@
 Scoped module wrappers preserve the authored ES-module boundaries.
 """
 from pathlib import Path
-import json,re
+import base64,json,mimetypes,re
 site=Path(__file__).resolve().parents[1]
 chunks=[]
-for name in ['model','accounts','pilot','economics','production','sales']:
+for name in ['model','targets','accounts','pilot','economics','production','sales']:
     code=(site/f'{name}.js').read_text()
+    if name=='targets':
+        for asset in sorted((site/'assets'/'logos').glob('*')):
+            if asset.is_file():
+                mime=mimetypes.guess_type(asset.name)[0] or 'application/octet-stream'
+                encoded=base64.b64encode(asset.read_bytes()).decode()
+                code=code.replace('assets/logos/'+asset.name,f'data:{mime};base64,{encoded}')
     names=re.findall(r'^export\s+(?:function|const|let|class)\s+(\w+)',code,re.M)
     assert names, name
     code=re.sub(r'^export\s+','',code,flags=re.M)
