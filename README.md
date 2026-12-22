@@ -9,6 +9,7 @@ Serve this directory with any static HTTP server, then open `/`. No build step o
 ## Pages
 
 - `/`: four short experience chapters, one featured project, and the Professional DNA and Personal DNA speaking cues, ending with a blank button for the spoken close.
+- `/sales-plan/`: the original December 1 Brian interview presentation, restored with its original design, content, twelve company profiles, sales goals, and supporting tools.
 - `/field-to-brand/`: messaging and positioning work with Marketing and Product.
 - `/trial-to-decision/`: an anonymized construction evaluation and commercial decision.
 - `/prospecting-workflow/`: an interactive five-stage AI-assisted prospecting methodology.
@@ -76,3 +77,9 @@ The homepage ends with a visually blank, keyboard-accessible button labeled “O
 The title screen and Venn diagram share the same homepage frame. The hidden diagram is inert until entered; keyboard focus moves into the presentation after the reveal. Deep chapter links bypass the opening. Reduced motion disables the shimmer and reveal movement. Without GSAP or JavaScript, the original completed diagram and all chapter text remain available. The homepage speaking-reference section and supporting links are unchanged.
 
 The circle reveals change opacity only: each circle and symbol uses its final position and scale from the outset. Later chapters retain the visible circles while adding the next. Reverse navigation fades circles out without changing their size.
+
+## Original Brian presentation
+
+The `Sales plan` link in the homepage menu opens `/sales-plan/`. This is the original presentation from commit `bd69e481f20a85ba3f16c39087df03f213d9f443`, before Beyond the Résumé replaced the repository homepage. Its forty files were restored without content or styling changes. Relative assets, module imports, data requests, and hash navigation work within the new directory. The original standalone `preview.html` is also retained at `/sales-plan/preview.html`.
+
+The restored presentation is self-contained and uses its own styles. Its historical plan date, assumptions, and research remain as originally presented. The current homepage and supporting portfolio pages continue at their existing routes.

@@ -1,0 +1,2403 @@
+{
+  "artifact": "Dozer_Model_Specification",
+  "version": "1.0",
+  "as_of": "2026-11-25",
+  "status": "Sharing specification with unconfirmed planning assumptions; not a company forecast or current quote.",
+  "author_context": "Dave Alexander's proposed operating model.",
+  "scope": {
+    "commercial_horizon_months": 24,
+    "customer_roi_period": "User-selected and independently dated",
+    "default_scenario": "blank",
+    "forecast_defaults": null,
+    "current_quote_claim": false,
+    "dozer_forecast_claim": false,
+    "accounting_revenue_calculated": false
+  },
+  "source_basis": [
+    {
+      "id": "D03",
+      "title": "Dozer demo and pilot offer",
+      "publication_date": null,
+      "url": "https://www.dozer.ai/demo/",
+      "evidence_category": "company_advertised_capability",
+      "qualification": "Company-advertised $2,500 one-machine/45-day credited pilot, recorded November 25, 2026. Current applicability, credit eligibility, accounting allocation, refunds and pilot software terms require confirmation.",
+      "research_checked_on": "2026-11-25"
+    },
+    {
+      "id": "model_design",
+      "title": "Dave proposed economics model specification",
+      "publication_date": "2026-11-25",
+      "url": null,
+      "evidence_category": "dave_proposal",
+      "qualification": "Design choices are not Dozer policy or evidence of performance."
+    },
+    {
+      "id": "planning_assumptions",
+      "title": "Illustrative planning assumptions requiring confirmation",
+      "publication_date": null,
+      "url": null,
+      "evidence_category": "illustrative_scenario",
+      "qualification": "Hardware and subscription amounts are editable scenario inputs, not published facts, current quotes or approved commercial terms. Confirm kit definition, inclusions, pricing, discounts and payment timing before operational use."
+    }
+  ],
+  "input_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Dozer economics scenario inputs (declarative planning schema)",
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "scenario_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scenario_label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scenario_kind": {
+        "enum": [
+          "blank",
+          "illustrative",
+          "user_supplied",
+          "observed"
+        ]
+      },
+      "start_month": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^\\d{4}-(0[1-9]|1[0-2])-01$"
+      },
+      "currency": {
+        "enum": [
+          "USD"
+        ]
+      },
+      "partial_month_convention": {
+        "enum": [
+          "actual_billable_days_in_calendar_month",
+          "full_month_per_confirmed_contract",
+          "custom_confirmed_contract",
+          null
+        ]
+      },
+      "custom_billing_definition": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "opportunities": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/Opportunity"
+        }
+      },
+      "cohorts": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/Cohort"
+        }
+      },
+      "commercial_events": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/CommercialEvent"
+        }
+      },
+      "contracts": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/Contract"
+        }
+      },
+      "pilot_payments": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/PilotPayment"
+        }
+      },
+      "cash_events": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/CashEvent"
+        }
+      },
+      "capacity_months": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/CapacityMonth"
+        }
+      },
+      "cost_components": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/CostComponent"
+        }
+      },
+      "roi_periods": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/RoiPeriod"
+        }
+      },
+      "delay_assumptions": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/DelayAssumption"
+        }
+      },
+      "funnel_assumptions": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/FunnelAssumption"
+        }
+      },
+      "input_provenance": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/InputProvenance"
+        }
+      },
+      "opening_baseline_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "cash_receipts_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "cash_outflows_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "customer_cost_inventory_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "customer_cost_timing_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "benefit_timing_complete": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "channel_treatment_confirmed": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "accounting_policy_reference": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "scenario_id",
+      "scenario_label",
+      "scenario_kind",
+      "start_month",
+      "currency",
+      "partial_month_convention",
+      "custom_billing_definition",
+      "opportunities",
+      "cohorts",
+      "commercial_events",
+      "contracts",
+      "pilot_payments",
+      "cash_events",
+      "capacity_months",
+      "cost_components",
+      "roi_periods",
+      "delay_assumptions",
+      "funnel_assumptions",
+      "input_provenance",
+      "opening_baseline_complete",
+      "cash_receipts_complete",
+      "cash_outflows_complete",
+      "customer_cost_inventory_complete",
+      "customer_cost_timing_complete",
+      "benefit_timing_complete",
+      "channel_treatment_confirmed",
+      "accounting_policy_reference"
+    ],
+    "$defs": {
+      "InputProvenance": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "input_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "not_provided",
+              "reported",
+              "illustrative",
+              "confirmed"
+            ]
+          },
+          "evidence_category": {
+            "enum": [
+              "public_primary_source_fact",
+              "company_advertised_capability",
+              "dave_proposal",
+              "illustrative_scenario",
+              "unknown"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "checked_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "qualification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "input_path",
+          "status",
+          "evidence_category",
+          "source_ids",
+          "checked_date",
+          "qualification"
+        ]
+      },
+      "EntityLink": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "parent_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "operating_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "project_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "end_user_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "partner_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "parent_entity_id",
+          "operating_entity_id",
+          "project_id",
+          "end_user_entity_id",
+          "partner_entity_id"
+        ]
+      },
+      "Opportunity": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "opportunity_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entity_links": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/EntityLink"
+            }
+          },
+          "origin": {
+            "enum": [
+              "opening_inherited",
+              "candidate_sourced",
+              "partner_sourced",
+              "unclassified"
+            ]
+          },
+          "partner_assisted": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "assisting_partner_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "origin_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "stage": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "decision_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "optional_future_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "quantity_verified": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "opportunity_id",
+          "entity_links",
+          "origin",
+          "partner_assisted",
+          "assisting_partner_ids",
+          "origin_evidence_ids",
+          "stage",
+          "decision_date",
+          "optional_future_units",
+          "quantity_verified"
+        ]
+      },
+      "Cohort": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cohort_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "opportunity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contract_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kit_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "opening_paid_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "opening_delivered_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "hardware_owner_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "subscription_payer_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "beneficiary_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "subscription_owner_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "billable_entitlement_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "net_hardware_price_per_kit": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "net_monthly_subscription_per_paid_unit": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "subscription_basis": {
+            "enum": [
+              "dozer_net_contract_rate",
+              "customer_paid_rate",
+              null
+            ]
+          },
+          "price_inclusions": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "cohort_id",
+          "opportunity_id",
+          "contract_id",
+          "kit_ids",
+          "units",
+          "opening_paid_units",
+          "opening_delivered_units",
+          "hardware_owner_entity_id",
+          "subscription_payer_entity_id",
+          "beneficiary_entity_id",
+          "subscription_owner_entity_id",
+          "billable_entitlement_id",
+          "net_hardware_price_per_kit",
+          "net_monthly_subscription_per_paid_unit",
+          "subscription_basis",
+          "price_inclusions",
+          "evidence_ids"
+        ]
+      },
+      "CommercialEvent": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cohort_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "event_type": {
+            "enum": [
+              "new_purchase",
+              "delivery",
+              "acceptance",
+              "installation",
+              "activation",
+              "deactivation",
+              "price_change",
+              "billable_pause_start",
+              "billable_pause_end",
+              "operational_pause_start",
+              "operational_pause_end",
+              "transfer",
+              "return",
+              "refund",
+              "inventory_receipt",
+              "decision",
+              "expansion_purchase"
+            ]
+          },
+          "effective_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "kit_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "new_monthly_rate": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "from_site_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "to_site_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "billing_effect_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "linked_event_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "event_id",
+          "cohort_id",
+          "event_type",
+          "effective_date",
+          "units",
+          "kit_ids",
+          "amount",
+          "new_monthly_rate",
+          "from_site_id",
+          "to_site_id",
+          "billing_effect_confirmed",
+          "linked_event_id",
+          "evidence_ids"
+        ]
+      },
+      "Contract": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "contract_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "opportunity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "signed_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "committed_hardware_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "net_hardware_price": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "committed_software_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "net_monthly_software_price": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "noncancelable_software_months": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "optional_software_months": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "cancelable_spend": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "other_committed_charges": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "discounts_and_allowances": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "pilot_credit_already_in_contract_price": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "commitment_terms_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "bookings_definition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "contract_id",
+          "opportunity_id",
+          "signed_date",
+          "committed_hardware_units",
+          "net_hardware_price",
+          "committed_software_units",
+          "net_monthly_software_price",
+          "noncancelable_software_months",
+          "optional_software_months",
+          "cancelable_spend",
+          "other_committed_charges",
+          "discounts_and_allowances",
+          "pilot_credit_already_in_contract_price",
+          "commitment_terms_confirmed",
+          "bookings_definition",
+          "evidence_ids"
+        ]
+      },
+      "PilotPayment": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "payment_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cohort_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "payment_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "paid_amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "credit_applied_amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "credit_application_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "purchase_event_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "refund_amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "refund_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "pilot_subscription_amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "credit_terms_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "payment_id",
+          "cohort_id",
+          "payment_date",
+          "paid_amount",
+          "credit_applied_amount",
+          "credit_application_date",
+          "purchase_event_id",
+          "refund_amount",
+          "refund_date",
+          "pilot_subscription_amount",
+          "credit_terms_confirmed",
+          "evidence_ids"
+        ]
+      },
+      "CashEvent": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cash_event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "linked_event_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cohort_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "perspective": {
+            "enum": [
+              "dozer",
+              "customer",
+              "partner"
+            ]
+          },
+          "direction": {
+            "enum": [
+              "receipt",
+              "outflow"
+            ]
+          },
+          "category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "basis": {
+            "enum": [
+              "actual",
+              "contract_schedule",
+              "illustrative_schedule"
+            ]
+          },
+          "tax_treatment_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "cash_event_id",
+          "linked_event_id",
+          "cohort_id",
+          "perspective",
+          "direction",
+          "category",
+          "amount",
+          "date",
+          "basis",
+          "tax_treatment_confirmed",
+          "evidence_ids"
+        ]
+      },
+      "CapacityMonth": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "month": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 24
+          },
+          "new_hardware_available": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "installation_capacity": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "concurrent_pilot_capacity": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "customer_access_ready": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "readiness_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "month",
+          "new_hardware_available",
+          "installation_capacity",
+          "concurrent_pilot_capacity",
+          "customer_access_ready",
+          "readiness_confirmed",
+          "evidence_ids"
+        ]
+      },
+      "CostComponent": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "cost_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "hardware",
+              "subscription",
+              "installation",
+              "travel",
+              "freight",
+              "tax",
+              "data",
+              "service",
+              "warranty",
+              "replacement",
+              "hosting",
+              "channel",
+              "finance",
+              "other"
+            ]
+          },
+          "perspective": {
+            "enum": [
+              "dozer",
+              "customer",
+              "partner"
+            ]
+          },
+          "status": {
+            "enum": [
+              "confirmed_amount",
+              "confirmed_zero",
+              "not_applicable",
+              "not_provided"
+            ]
+          },
+          "amount": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "cohort_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "included_in_other_cost_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "timing_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "cost_id",
+          "category",
+          "perspective",
+          "status",
+          "amount",
+          "date",
+          "cohort_id",
+          "included_in_other_cost_id",
+          "timing_confirmed",
+          "evidence_ids"
+        ]
+      },
+      "RoiPeriod": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "period_start": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "period_end_exclusive": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "cohort_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eligible_operational_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "attributable_hours_per_unit_day": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "eligible_operating_days": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "eligible_work_hours_per_unit_day": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "realizable_value_per_hour": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "benefit_start_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "benefit_pool_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "benefit_type": {
+            "enum": [
+              "avoidable_cash",
+              "realized_incremental_contribution",
+              "unmonetized_capacity",
+              "risk_scenario"
+            ]
+          },
+          "beneficiary_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "payer_entity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cash_realization_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "cash_realization_confirmed": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "baseline_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "intervention_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "validation_status": {
+            "enum": [
+              "illustrative",
+              "buyer_validated",
+              "unresolved"
+            ]
+          }
+        },
+        "required": [
+          "period_start",
+          "period_end_exclusive",
+          "cohort_id",
+          "eligible_operational_units",
+          "attributable_hours_per_unit_day",
+          "eligible_operating_days",
+          "eligible_work_hours_per_unit_day",
+          "realizable_value_per_hour",
+          "benefit_start_date",
+          "benefit_pool_id",
+          "benefit_type",
+          "beneficiary_entity_id",
+          "payer_entity_id",
+          "cash_realization_date",
+          "cash_realization_confirmed",
+          "baseline_evidence_ids",
+          "intervention_evidence_ids",
+          "validation_status"
+        ]
+      },
+      "DelayAssumption": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "opportunity_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "delay_type": {
+            "enum": [
+              "decision",
+              "procurement",
+              "supply",
+              "installation",
+              "adoption",
+              "expansion"
+            ]
+          },
+          "days": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "basis": {
+            "enum": [
+              "illustrative",
+              "observed",
+              "contractual",
+              "not_provided"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "opportunity_id",
+          "delay_type",
+          "days",
+          "basis",
+          "evidence_ids"
+        ]
+      },
+      "FunnelAssumption": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "enum": [
+              "opening_inherited",
+              "candidate_sourced",
+              "partner_sourced",
+              "unclassified"
+            ]
+          },
+          "eligible_accounts": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "held_discoveries": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "qualified_evaluations": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "signed_pilots": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "completed_pilots": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "funded_deployments": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "conversion_rate": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "decision_lag_days": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "procurement_lag_days": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "first_order_units": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "basis": {
+            "enum": [
+              "illustrative",
+              "observed",
+              "not_provided"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "source",
+          "eligible_accounts",
+          "held_discoveries",
+          "qualified_evaluations",
+          "signed_pilots",
+          "completed_pilots",
+          "funded_deployments",
+          "conversion_rate",
+          "decision_lag_days",
+          "procurement_lag_days",
+          "first_order_units",
+          "basis",
+          "evidence_ids"
+        ]
+      }
+    }
+  },
+  "reported_planning_ranges": {
+    "hardware_per_kit_usd": {
+      "minimum": 12000,
+      "maximum": 14000,
+      "source_ids": [
+        "planning_assumptions"
+      ],
+      "evidence_category": "illustrative_scenario",
+      "qualification": "Unconfirmed planning assumption; not a published price or current quote."
+    },
+    "software_per_unit_month_usd": {
+      "minimum": 200,
+      "maximum": 300,
+      "source_ids": [
+        "planning_assumptions"
+      ],
+      "evidence_category": "illustrative_scenario",
+      "qualification": "Unconfirmed planning assumption; not a published price or current quote."
+    },
+    "pilot_payment_usd": {
+      "amount": 2500,
+      "source_ids": [
+        "D03"
+      ],
+      "evidence_category": "company_advertised_capability"
+    },
+    "qualification": "Illustrative planning ranges requiring confirmation. They are not blank-scenario defaults, current quotes, approved packages, volume discounts or company forecasts. The separately attributed pilot offer also requires a current applicability check."
+  },
+  "attribution_rules": {
+    "exclusive_origin": [
+      "opening_inherited",
+      "candidate_sourced",
+      "partner_sourced",
+      "unclassified"
+    ],
+    "independent_dimension": "partner_assisted is true, false or null; partner identity and evidence are retained.",
+    "rollup_order": [
+      "opening_inherited origin => Opening/inherited, even if partner-assisted.",
+      "otherwise partner_sourced origin or confirmed partner_assisted true => Partner-assisted/attributed.",
+      "otherwise candidate_sourced origin AND partner_assisted false => Candidate-sourced direct.",
+      "otherwise => Unclassified/pending attribution; do not coerce unknown assistance to false."
+    ],
+    "assistance_overlay": "All confirmed partner-assisted opportunities may also appear in an explicitly non-additive assistance view; never sum that view with exclusive buckets.",
+    "dedup_keys": [
+      "kit_id",
+      "billable_entitlement_id",
+      "purchase_event_id",
+      "contract_id"
+    ],
+    "entity_rule": "Parent, operating entity, JV and project links are relationship records, not extra opportunities or units.",
+    "channel_rule": "Distributor order and downstream deployment of the same kit are linked events, not two sales. End-user commercial spend and Dozer net commercial value use explicit perspectives.",
+    "origin_changes": "Require dated evidence; inherited progression never becomes candidate-sourced solely because Dave advances it."
+  },
+  "null_semantics": {
+    "blank_means": "Not provided, represented as JSON null. Never coerce to zero, false, an empty date or a validated unlimited capacity.",
+    "zero_means": "Explicitly supplied zero. Cost status confirmed_zero must have amount 0; not_provided must have amount null.",
+    "full_total_rule": "If a required component is unknown, the complete dependent total is null and names the missing inputs.",
+    "partial_subtotal_rule": "Known components may be summed only with status partial and a visible exclusions list. Never label that figure total cost, net cash, gross profit or complete ROI.",
+    "irrelevant_component_rule": "Zero eligible units can yield zero associated new purchases when unit count is confirmed; it cannot establish unrelated missing balances or contract terms.",
+    "unknown_rate_rule": "Counts remain visible; monetary metrics using an unknown applicable rate are null.",
+    "unknown_cost_rule": "Hardware-plus-subscription subtotal may be displayed, but complete ROI and cash payback remain null. An explicitly selected known-cost scenario may display partial ROI with omitted components beside it.",
+    "zero_cost_rule": "ROI null with status undefined_zero_cost; never Infinity or 0%.",
+    "missing_baseline_rule": "Do not claim a complete active-unit/ARR total without opening units and rates. A newly added cohort subtotal can be shown as partial.",
+    "empty_arrays_rule": "An empty ledger means no entered records, not a verified absence of events. Completeness flags and provenance determine whether a zero total is valid.",
+    "output_shape": {
+      "value": "number or null",
+      "status": "complete | partial | not_provided | undefined_zero_cost | invalid | not_reached",
+      "missing_inputs": "array",
+      "excluded_components": "array",
+      "label": "string"
+    }
+  },
+  "equations": [
+    {
+      "id": "hardware_purchased",
+      "expression": "SUM(newly_purchased_kits_i * net_hardware_price_i)",
+      "basis": "Unique new-purchase events in the period; credited pilot consideration is included in the agreed purchase price."
+    },
+    {
+      "id": "hardware_delivered_view",
+      "expression": "SUM(new_kits_delivered_i * applicable_net_hardware_price_i)",
+      "basis": "Delivery-dated view of the same purchased kits; do not add to purchased value."
+    },
+    {
+      "id": "active_paid_units",
+      "expression": "prior_active_paid_units + activations - deactivations",
+      "basis": "Effective subscription changes only; billable pauses adjust the paid state under confirmed terms."
+    },
+    {
+      "id": "exit_mrr",
+      "expression": "SUM(active_paid_units_at_month_end_i * applicable_net_monthly_subscription_rate_i)",
+      "basis": "Exclude hardware, unconverted trial fees and one-time charges; require confirmed net channel basis."
+    },
+    {
+      "id": "exit_arr",
+      "expression": "exit_mrr * 12",
+      "basis": "Point-in-time annualized recurring rate; no prior-year service requirement."
+    },
+    {
+      "id": "service_value",
+      "expression": "SUM(billable_unit_months_i,m * applicable_monthly_rate_i,m)",
+      "basis": "Split intervals at activation/deactivation, billable pauses and rate changes."
+    },
+    {
+      "id": "bookings",
+      "expression": "SUM(contracted_hardware_value + noncancelable_committed_software_value + other_committed_charges - applicable_allowances)",
+      "basis": "Requires signed terms and explicit bookings definition; omit optional/cancelable future rollout and do not subtract prepaid credit as a price discount."
+    },
+    {
+      "id": "gross_collections",
+      "expression": "SUM(cash_receipts_in_period)",
+      "basis": "Actual or explicitly dated scheduled collections, labeled separately."
+    },
+    {
+      "id": "net_cash",
+      "expression": "SUM(cash_receipts_in_period) - SUM(cash_outflows_in_period)",
+      "basis": "Requires complete dated receipt and outflow inventories; otherwise null with partial components visible."
+    },
+    {
+      "id": "roi_benefit",
+      "expression": "SUM(eligible_operational_units * attributable_recovered_hours_per_unit_day * eligible_operating_days * realizable_value_per_hour)",
+      "basis": "Per deployed cohort and period; never monetize unvalidated capacity or risk in the base case."
+    },
+    {
+      "id": "roi_cost",
+      "expression": "hardware + subscription_for_selected_period + confirmed_incremental_costs",
+      "basis": "Unique costs and explicit completeness inventory. Converted pilot credit counts once within total project acquisition cost."
+    },
+    {
+      "id": "net_value",
+      "expression": "benefit - cost",
+      "basis": "Allow negative values; complete or visibly qualified known-cost scenario."
+    },
+    {
+      "id": "roi",
+      "expression": "net_value / cost",
+      "basis": "Only for cost > 0 and known benefit; display as percentage with no clamp."
+    },
+    {
+      "id": "break_even_minutes",
+      "expression": "60 * cost / (eligible_units * operating_days * realizable_hourly_value)",
+      "basis": "Only with positive denominator; additional costs raise the threshold."
+    },
+    {
+      "id": "cumulative_cash_value",
+      "expression": "prior_cumulative_cash_value + validated_cash_benefits_m - customer_cash_expenditures_m",
+      "basis": "Benefits and expenditures are dated over deployment; cash payback cannot use undated annual savings."
+    }
+  ],
+  "event_rules": [
+    "Month 1-24 begins at the selected calendar start month. Dates and calendar month names appear alongside relative month numbers.",
+    "Illustrative convention: actual billable days / actual days in calendar month, using [activation_date, deactivation_date) intervals. This convention is a proposal; contract billing overrides it explicitly.",
+    "A mid-month activation may contribute fractional service value and full month-end MRR. Month-end units alone do not determine subscription-period value.",
+    "Opening active units contribute service and recurring run rate, not new hardware sales. Opening contracted backlog is separate from new commitments.",
+    "Delivery, customer acceptance, installation/readiness and activation have independent dates. Validate chronological dependencies or record an explicit documented exception.",
+    "Expansion is a new incremental cohort linked to the same account/project, not a duplicate full-fleet total. It needs a funded scope and fulfillment plan.",
+    "A transfer changes site/location only. A separate documented new purchase or billable entitlement is required to create extra hardware value or paid units.",
+    "A churn/deactivation event cannot exceed active units. Prior service value remains intact after churn.",
+    "Operational pause and billing pause differ. Unknown pause treatment leaves dependent billable-day calculations unresolved.",
+    "Effective-dated price changes split service intervals; do not overwrite historical prices.",
+    "If supplied, available stock, installation capacity, customer access and readiness constrain delivery/install/activation. Carry backlog forward and identify the limiting constraint.",
+    "If constraints are missing, label the worked schedule unconstrained and illustrative, with capacity not provided; it is not a validated production forecast.",
+    "Decision, procurement and fulfillment delays shift dependent events consistently. Preserve events outside Month 24 and explain their exclusion from period totals.",
+    "Pilot credit applies at most once to a linked purchase. Credit above purchase price requires explicit excess-credit/refund terms; do not silently discard or invent a refund.",
+    "Pilot kit ownership and conversion terms determine whether a new sale occurs. Trial use by itself is not a purchase or a paid recurring entitlement.",
+    "No arbitrary pilot conversion default, pipeline coverage multiple, deal-size distribution or sales-cycle benchmark. Funnel assumptions remain blank unless supplied or explicitly illustrative.",
+    "New purchase and corresponding refund/return events must be linked; distinguish gross purchases, reversals and net commercial value rather than deleting history."
+  ],
+  "roi_and_payback_rules": {
+    "benefit_panels": [
+      "avoidable_cash",
+      "realized_incremental_contribution",
+      "unmonetized_capacity",
+      "separate_risk_scenario"
+    ],
+    "base_case": "Only validated avoidable cash or realizable incremental contribution from an attributable operational change. Display categories separately; combine only non-overlapping pools with an explicit interpretation.",
+    "double_count_guard": "Each benefit_pool_id represents distinct hours/costs. An all-in hourly value may already include labor, fuel and equipment; adding those savings again is forbidden.",
+    "excluded_defaults": [
+      "spotter removal",
+      "all measured idle time as recoverable",
+      "unvalidated incident reduction",
+      "insurance premium reduction",
+      "full billing rate as cash savings"
+    ],
+    "rental_perspective": "Require beneficiary, payer, hardware owner and subscription owner. End-user off-rent benefit is not automatically rental-owner benefit.",
+    "deployment": "Benefits begin after operational readiness and any supplied adoption ramp; eligible days and units are phased. Costs follow their actual expenditure dates.",
+    "cash_payback_required": [
+      "complete applicable cost inventory",
+      "dated hardware/subscription/incremental expenditures",
+      "dated validated cash benefits",
+      "selected horizon",
+      "identified perspective"
+    ],
+    "cash_payback_definition": "First month with nonnegative cumulative validated cash benefits less cash expenditures after an initial outlay. If later planned expansion returns the balance below zero, flag this and optionally show the first sustained recovery month.",
+    "capacity_recovery": "A separate economic-value recovery view may use monetized capacity; label it accordingly and never call it validated cash payback.",
+    "incomplete_cost_behavior": {
+      "complete_roi": null,
+      "cash_payback": null,
+      "allowed": "Known-cost subtotal and explicitly labeled partial ROI sensitivity with missing components visible. Do not report an unlabeled payback from incomplete costs."
+    },
+    "no_recovery": "Not reached within selected horizon; value null with status not_reached.",
+    "no_initial_outlay": "Report no initial outlay when verified; do not invent a zero-month recovered investment.",
+    "granularity": "Month-level by default. Fractional interpolation requires a visible within-month timing assumption and is optional."
+  },
+  "validation_and_controls": {
+    "required_controls": [
+      "scenario label",
+      "start-month picker",
+      "editable cohort schedule",
+      "editable rates",
+      "billing convention",
+      "input summary",
+      "missing-input list",
+      "reset this tool to blank",
+      "load named illustrative example",
+      "reset this tool to its example",
+      "sensitivity comparison"
+    ],
+    "shared_assumptions": "Hardware/software inputs may be linked explicitly; production units and customer ROI units remain independent.",
+    "invalid_inputs": [
+      "negative unit count",
+      "fractional physical kits",
+      "negative price",
+      "recovered hours above eligible work hours",
+      "deactivation beyond active units",
+      "duplicate event IDs",
+      "credit applied twice",
+      "cash event counted under multiple perspectives in one total"
+    ],
+    "rounding": "Calculate at full precision. Display USD amounts to cents or clearly labeled abbreviated units; percentages to two decimals when needed.",
+    "dates": "Validate dates and period order; no inferred start year or assumed January start.",
+    "sensitivity": "Show which assumptions changed. Use price ranges, decision delay, installation capacity, recovered minutes and realizable hourly value without claiming forecast confidence.",
+    "unavailable_metrics": [
+      "Accounting revenue without verified contract treatment",
+      "Gross profit without appropriate revenue basis and complete hardware/deployment/warranty/hosting/channel costs",
+      "Net cash without complete dated outflows"
+    ]
+  },
+  "illustrative_scenarios": [
+    {
+      "id": "midpoint_unit_arithmetic",
+      "label": "Illustrative midpoint arithmetic; not Dozer forecast or quote",
+      "inputs": {
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_billable_months": 12,
+        "unit_counts": [
+          10,
+          25,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ]
+      },
+      "excluded_costs": [
+        "installation",
+        "finance",
+        "taxes",
+        "freight",
+        "unconfirmed incremental costs"
+      ],
+      "source_ids": [
+        "planning_assumptions",
+        "model_design"
+      ],
+      "input_qualification": "Numerical inputs are illustrative assumptions requiring confirmation; outputs demonstrate arithmetic only."
+    },
+    {
+      "id": "july_activation",
+      "label": "Illustrative July 1 activation mechanics",
+      "inputs": {
+        "units": 100,
+        "activation_month_day": "07-01",
+        "monthly_software": 250,
+        "full_months_through_december": 6
+      },
+      "source_ids": [
+        "planning_assumptions",
+        "model_design"
+      ],
+      "input_qualification": "Numerical inputs are illustrative assumptions requiring confirmation; outputs demonstrate arithmetic only."
+    },
+    {
+      "id": "roi_sensitivity",
+      "label": "Illustrative known-cost ROI sensitivity; excludes installation, financing and other unprovided costs",
+      "inputs": {
+        "units": 50,
+        "operating_days": 250,
+        "realizable_hourly_value": 100,
+        "known_cost": 800000,
+        "recovered_hours_per_unit_day": [
+          0.25,
+          0.5,
+          1
+        ]
+      },
+      "complete_roi": null,
+      "source_ids": [
+        "planning_assumptions",
+        "model_design"
+      ],
+      "input_qualification": "Numerical inputs are illustrative assumptions requiring confirmation; outputs demonstrate arithmetic only."
+    },
+    {
+      "id": "phased_cash_fixture",
+      "label": "Synthetic test fixture with complete assumed cash costs and realized cash benefit; not customer evidence",
+      "inputs": {
+        "units": 1,
+        "hardware_paid_at_start": 13000,
+        "subscription_paid_each_month_end": 250,
+        "validated_cash_benefit_each_month_end": 2000,
+        "all_other_costs_explicitly_confirmed_zero_for_fixture": true
+      },
+      "source_ids": [
+        "planning_assumptions",
+        "model_design"
+      ],
+      "input_qualification": "Numerical inputs are illustrative assumptions requiring confirmation; outputs demonstrate arithmetic only."
+    }
+  ],
+  "test_vectors": [
+    {
+      "id": "units_10",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 10,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 130000,
+        "exit_mrr": 2500,
+        "exit_arr": 30000,
+        "hardware_plus_12_months": 160000,
+        "hardware_plus_36_months_expenditure_only": 220000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_25",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 25,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 325000,
+        "exit_mrr": 6250,
+        "exit_arr": 75000,
+        "hardware_plus_12_months": 400000,
+        "hardware_plus_36_months_expenditure_only": 550000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_50",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 50,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 650000,
+        "exit_mrr": 12500,
+        "exit_arr": 150000,
+        "hardware_plus_12_months": 800000,
+        "hardware_plus_36_months_expenditure_only": 1100000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_100",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 100,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 1300000,
+        "exit_mrr": 25000,
+        "exit_arr": 300000,
+        "hardware_plus_12_months": 1600000,
+        "hardware_plus_36_months_expenditure_only": 2200000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_250",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 250,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 3250000,
+        "exit_mrr": 62500,
+        "exit_arr": 750000,
+        "hardware_plus_12_months": 4000000,
+        "hardware_plus_36_months_expenditure_only": 5500000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_500",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 500,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 6500000,
+        "exit_mrr": 125000,
+        "exit_arr": 1500000,
+        "hardware_plus_12_months": 8000000,
+        "hardware_plus_36_months_expenditure_only": 11000000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "units_1000",
+      "label": "Full-period midpoint arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 1000,
+        "hardware_price": 13000,
+        "monthly_software": 250,
+        "full_months": 12
+      },
+      "expected": {
+        "hardware_value": 13000000,
+        "exit_mrr": 250000,
+        "exit_arr": 3000000,
+        "hardware_plus_12_months": 16000000,
+        "hardware_plus_36_months_expenditure_only": 22000000,
+        "accounting_revenue": null,
+        "bookings_without_contract": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "price_range",
+      "label": "Per-unit reported planning range arithmetic",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "hardware_range": [
+          12000,
+          14000
+        ],
+        "monthly_software_range": [
+          200,
+          300
+        ]
+      },
+      "expected": {
+        "first_12_full_months_range": [
+          14400,
+          17600
+        ],
+        "annual_software_run_rate_range": [
+          2400,
+          3600
+        ]
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "july_100",
+      "label": "July 1 activation through December",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 100,
+        "monthly_software": 250,
+        "full_billable_months": 6
+      },
+      "expected": {
+        "billable_unit_months": 600,
+        "service_value": 150000,
+        "exit_mrr": 25000,
+        "exit_arr": 300000
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "july_24_month_horizon",
+      "label": "January-start 24-month horizon, July Year 1 activation",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 100,
+        "monthly_software": 250,
+        "active_months": 18
+      },
+      "expected": {
+        "billable_unit_months": 1800,
+        "service_value": 450000,
+        "exit_arr": 300000
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "pilot_credit",
+      "label": "Credited pilot against purchase",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "purchase_price": 13000,
+        "pilot_paid_and_applied": 2500
+      },
+      "expected": {
+        "purchase_balance": 10500,
+        "hardware_value": 13000,
+        "total_acquisition_cost": 13000,
+        "incremental_hardware_value_from_credit": 0,
+        "cash_timing_without_dates": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "break_even",
+      "label": "Break-even before additional costs",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 1,
+        "known_cost": 16000,
+        "operating_days": 250,
+        "hourly_value": 100
+      },
+      "expected": {
+        "hours_per_machine_day": 0.64,
+        "minutes_per_machine_day": 38.4,
+        "complete_roi_without_incremental_cost_inventory": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "roi_0.25",
+      "label": "Illustrative 50-unit known-cost sensitivity",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 50,
+        "hours_per_day": 0.25,
+        "operating_days": 250,
+        "hourly_value": 100,
+        "known_cost": 800000,
+        "incremental_costs_complete": false
+      },
+      "expected": {
+        "benefit": 312500,
+        "known_cost_net_value": -487500,
+        "partial_roi_ratio": -0.609375,
+        "partial_roi_percent": -60.9375,
+        "complete_roi": null,
+        "cash_payback": null,
+        "required_label": "Known-cost scenario; excludes installation, financing and other unprovided costs"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "roi_0.5",
+      "label": "Illustrative 50-unit known-cost sensitivity",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 50,
+        "hours_per_day": 0.5,
+        "operating_days": 250,
+        "hourly_value": 100,
+        "known_cost": 800000,
+        "incremental_costs_complete": false
+      },
+      "expected": {
+        "benefit": 625000,
+        "known_cost_net_value": -175000,
+        "partial_roi_ratio": -0.21875,
+        "partial_roi_percent": -21.875,
+        "complete_roi": null,
+        "cash_payback": null,
+        "required_label": "Known-cost scenario; excludes installation, financing and other unprovided costs"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "roi_1",
+      "label": "Illustrative 50-unit known-cost sensitivity",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 50,
+        "hours_per_day": 1.0,
+        "operating_days": 250,
+        "hourly_value": 100,
+        "known_cost": 800000,
+        "incremental_costs_complete": false
+      },
+      "expected": {
+        "benefit": 1250000,
+        "known_cost_net_value": 450000,
+        "partial_roi_ratio": 0.5625,
+        "partial_roi_percent": 56.25,
+        "complete_roi": null,
+        "cash_payback": null,
+        "required_label": "Known-cost scenario; excludes installation, financing and other unprovided costs"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "zero_benefit",
+      "label": "Confirmed zero benefit and complete positive cost",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "benefit": 0,
+        "cost": 16000,
+        "costs_complete": true
+      },
+      "expected": {
+        "net_value": -16000,
+        "roi_ratio": -1,
+        "roi_percent": -100
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "zero_cost",
+      "label": "True zero cost",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "benefit": 1000,
+        "cost": 0,
+        "costs_complete": true
+      },
+      "expected": {
+        "net_value": 1000,
+        "roi": null,
+        "roi_status": "undefined_zero_cost"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "missing_cost",
+      "label": "Missing cost must not become zero",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "benefit": 1000,
+        "cost": null
+      },
+      "expected": {
+        "net_value": null,
+        "roi": null,
+        "cash_payback": null,
+        "status": "not_provided"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "missing_benefit",
+      "label": "Missing attributable recovered hours",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "cost": 16000,
+        "hours_per_day": null
+      },
+      "expected": {
+        "benefit": null,
+        "net_value": null,
+        "roi": null,
+        "cash_payback": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "partial_month_activation",
+      "label": "July 16 activation, actual-day convention",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 1,
+        "monthly_software": 250,
+        "billable_days": 16,
+        "calendar_days": 31
+      },
+      "expected": {
+        "billable_unit_months": 0.5161290322580645,
+        "service_value_unrounded": 129.03225806451613,
+        "service_value_display": 129.03,
+        "exit_mrr": 250,
+        "exit_arr": 3000
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "partial_month_deactivation",
+      "label": "July 16 deactivation, half-open interval",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 1,
+        "monthly_software": 250,
+        "billable_days": 15,
+        "calendar_days": 31
+      },
+      "expected": {
+        "service_value_unrounded": 120.96774193548387,
+        "service_value_display": 120.97,
+        "exit_mrr": 0,
+        "exit_arr": 0
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "churn",
+      "label": "Opening units plus activations less deactivations",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "opening_active_units": 100,
+        "activations": 20,
+        "deactivations": 5,
+        "monthly_software": 250,
+        "event_dates": null
+      },
+      "expected": {
+        "exit_active_units": 115,
+        "exit_mrr": 28750,
+        "exit_arr": 345000,
+        "service_value": null,
+        "service_value_reason": "Event dates and billing convention required"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "transfer",
+      "label": "Transfer existing ten kits without contract changes",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "transferred_existing_kits": 10,
+        "new_purchases": 0,
+        "new_entitlements": 0
+      },
+      "expected": {
+        "incremental_hardware_value": 0,
+        "incremental_paid_units": 0,
+        "incremental_arr": 0,
+        "existing_subscription": "continues under existing terms"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "jv_partner_dedup",
+      "label": "Same 100 kits linked to two JV parents and a distributor",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "unique_kits": 100,
+        "entity_links": 3,
+        "hardware_price": 13000
+      },
+      "expected": {
+        "purchased_kits": 100,
+        "hardware_value": 1300000
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "origin_overlap",
+      "label": "Inherited opportunity with partner assistance",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "origin": "opening_inherited",
+        "partner_assisted": true,
+        "units": 10
+      },
+      "expected": {
+        "exclusive_bucket": "Opening/inherited",
+        "exclusive_units": 10,
+        "partner_assistance_overlay_units": 10,
+        "additive_total_units": 10
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "capacity",
+      "label": "Twenty available kits and capacity for eight installs",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "available_kits": 20,
+        "requested_installations": 15,
+        "installation_capacity": 8,
+        "all_other_readiness_confirmed": true
+      },
+      "expected": {
+        "installations": 8,
+        "installation_backlog": 7,
+        "remaining_uninstalled_stock": 12,
+        "activations": "Require separate activation readiness and billing dates"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "phased_payback",
+      "label": "Complete synthetic monthly cash fixture",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "initial_hardware_outflow": 13000,
+        "monthly_subscription_outflow": 250,
+        "monthly_realized_cash_benefit": 2000,
+        "cost_inventory_complete": true,
+        "timing_complete": true
+      },
+      "expected": {
+        "cumulative_after_month_7": -750,
+        "cumulative_after_month_8": 1000,
+        "cash_payback_month": 8,
+        "fractional_month_if_explicit_linear_interpolation": 7.428571428571429
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "no_payback",
+      "label": "Positive costs exceed validated cash benefit during horizon",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "initial_outflow": 13000,
+        "monthly_outflow": 250,
+        "monthly_cash_benefit": 100,
+        "months": 24,
+        "costs_complete": true
+      },
+      "expected": {
+        "ending_cumulative_cash": -16600,
+        "cash_payback": null,
+        "status": "not_reached"
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "cash_missing_outflows",
+      "label": "Known collections but incomplete outflows",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "gross_collections": 13000,
+        "outflows": null,
+        "outflows_complete": false
+      },
+      "expected": {
+        "gross_collections": 13000,
+        "net_cash": null,
+        "gross_profit": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "unknown_subscription_rate",
+      "label": "Known active units but missing rate",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "active_units": 100,
+        "monthly_software": null
+      },
+      "expected": {
+        "active_units": 100,
+        "exit_mrr": null,
+        "exit_arr": null
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "price_change",
+      "label": "July price change after 15 billable days",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "units": 1,
+        "old_rate": 250,
+        "new_rate": 300,
+        "old_rate_days": 15,
+        "new_rate_days": 16,
+        "month_days": 31
+      },
+      "expected": {
+        "service_value_unrounded": 275.80645161290323,
+        "service_value_display": 275.81,
+        "exit_mrr": 300,
+        "exit_arr": 3600
+      },
+      "status": "illustrative"
+    },
+    {
+      "id": "excess_credit",
+      "label": "Applied credit exceeds linked purchase",
+      "evidence_category": "illustrative_scenario",
+      "inputs": {
+        "purchase_price": 13000,
+        "applied_credit": 14000,
+        "excess_credit_terms": null
+      },
+      "expected": {
+        "purchase_balance": null,
+        "status": "invalid",
+        "reason": "Excess-credit/refund terms required; no negative balance or invented refund"
+      },
+      "status": "illustrative"
+    }
+  ],
+  "sharing_revision_date": "2026-12-01",
+  "model_design_notes": [
+    {
+      "finding": "No conflict in the required hardware, ARR, credit or ROI arithmetic.",
+      "action": "Retained all examples with illustrative labels."
+    },
+    {
+      "finding": "Net cash means collections minus actual outflows, while an isolated collections figure is narrower.",
+      "action": "Expose gross receipts, cash outflows and net cash separately. Suppress net cash when outflows are incomplete."
+    },
+    {
+      "finding": "The model distinguishes delivered and accepted kits from orders, installs and activations.",
+      "action": "Added distinct acceptance events and backlog views; deliveries never imply acceptance."
+    },
+    {
+      "finding": "Rental benefits depend on beneficiary, payer, hardware owner and subscription owner.",
+      "action": "Made these explicit cohort/ROI fields; no universal partner ROI."
+    },
+    {
+      "finding": "The model uses cash-flow payback. Released capacity may not be realized cash.",
+      "action": "Cash payback requires dated validated cash benefits and complete dated costs. Capacity-value recovery is separately labeled and cannot masquerade as cash payback."
+    },
+    {
+      "finding": "Partner assistance can overlap origin.",
+      "action": "Retained exclusive origin and assistance dimensions, plus an exclusive roll-up rule and non-additive assistance overlay."
+    }
+  ]
+}
