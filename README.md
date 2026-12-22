@@ -8,11 +8,12 @@ Serve this directory with any static HTTP server, then open `/`. No build step o
 
 ## Pages
 
-- `/`: four short experience chapters, one featured project, a personal introduction, and a conversation invitation.
+- `/`: four short experience chapters, one featured project, and the Professional DNA and Personal DNA speaking cues, ending with a blank button for the spoken close.
 - `/field-to-brand/`: messaging and positioning work with Marketing and Product.
 - `/trial-to-decision/`: an anonymized construction evaluation and commercial decision.
 - `/prospecting-workflow/`: an interactive five-stage AI-assisted prospecting methodology.
 - `/beyond/intangibles/`: a single-screen executive-interview speaking reference with Professional DNA and Personal DNA cues.
+- `/beyond/i-believe/`: a single-screen “I believe” title with the same champagne lettering and gold glitter as the opening.
 
 ## Content and assets
 
@@ -58,7 +59,7 @@ This version contains the reviewed optical presentation and Intangibles opening.
 
 ## Simplified homepage copy
 
-Each experience chapter now contains one headline, one supporting sentence, and an optional evidence link. The homepage continues with one featured project, a short personal paragraph, and a contact invitation. Repeated skill cards, values lists, and contribution sections were removed. The optional film remains a discreet link. Supporting pages are unchanged and remain linked from the chapters and project.
+Each company chapter contains one headline, its original supporting sentence, three concise speaking cues, and an optional evidence link. The homepage continues with one featured project and the Professional DNA and Personal DNA reference. The personal introduction, contact invitation, homepage closing quote, and footer were removed. The optional film remains a discreet link. Supporting case studies are unchanged and remain linked from the chapters and project.
 
 ## Intangibles speaking reference
 
@@ -66,7 +67,9 @@ Each experience chapter now contains one headline, one supporting sentence, and 
 
 ## Homepage intangibles section
 
-The same speaking reference is now embedded after the featured project and before the personal introduction, at `/#intangibles`. The header link scrolls to this section. The dedicated `/beyond/intangibles/` page remains available. Homepage entrance animation starts when the section enters view and respects reduced motion.
+The same twelve speaking cues are embedded after the featured project, at `/#intangibles`. The header link scrolls to this section. The dedicated `/beyond/intangibles/` page retains its existing closing statement. Homepage entrance animation starts when the section enters view and respects reduced motion.
+
+The homepage ends with a visually blank, keyboard-accessible button labeled “Open I believe” for assistive technology. It opens `/beyond/i-believe/`, which displays only the title and a small return control. The speech is delivered verbally and is not included on the page. The return link leads back to `/#intangibles`. The shared gold glitter and page entrance respect reduced-motion preferences.
 
 ## Button-driven opening
 

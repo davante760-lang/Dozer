@@ -1,0 +1,11 @@
+.belief-page{background:#08090a;overflow-x:clip}
+.belief-stage{position:relative;isolation:isolate;display:grid;place-items:center;min-height:100svh;padding:88px 24px;overflow:clip}
+.belief-content{transform:none;animation:belief-arrival 1.2s ease-out both}
+.belief-content .intro-name{font-size:clamp(66px,13.5vw,184px);white-space:nowrap}
+.belief-return{position:absolute;top:28px;left:clamp(24px,4.5vw,80px);z-index:2;width:46px;height:46px;display:grid;place-items:center;border:1px solid #d7cbb72b;border-radius:50%;color:#a99f8c;background:#08090a;text-decoration:none;transition:color .2s,border-color .2s}
+.belief-return svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.belief-return:hover{color:#eee5cf;border-color:#d7cbb780}
+.belief-return:focus-visible{outline:1px solid #d7cbb7;outline-offset:6px}
+@keyframes belief-arrival{from{opacity:0}to{opacity:1}}
+@media(max-width:800px){.belief-stage{padding-inline:18px}.belief-return{top:22px;left:22px}}
+@media(prefers-reduced-motion:reduce){.belief-content{animation:none}.belief-return{transition:none}}
