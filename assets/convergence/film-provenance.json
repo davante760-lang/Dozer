@@ -1,0 +1,19 @@
+{
+  "source": {
+    "path": "source/cinematic-reveal.mp4",
+    "width": 1920,
+    "height": 1080,
+    "duration": 11.75,
+    "fps": 24,
+    "hasAudio": false,
+    "bytes": 12511674,
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_38uQtBHuvTbaRKXvt97RwZl00Zo/881aa851-f07e-4284-8ef9-b5e7160259a8.mp4"
+  },
+  "poster": {
+    "path": "reality-1280.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 75296
+  },
+  "usage": "Optional user-opened film. No video preload. Original Higgsfield source retained unchanged; poster is a complete-frame extraction."
+}

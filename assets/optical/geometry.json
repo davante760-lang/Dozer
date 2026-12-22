@@ -1,0 +1,149 @@
+{
+  "applied": {
+    "path": "applied.png",
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "bytes": 446276,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "zero_alpha_pixels": 729061,
+    "nonzero_alpha_bbox": [
+      0,
+      0,
+      1019,
+      1024
+    ],
+    "strong_ring_bbox": [
+      85,
+      76,
+      934,
+      929
+    ],
+    "fitted_outer_ring_center": [
+      509.81,
+      502.35
+    ],
+    "fitted_outer_ring_radius": 426.16,
+    "brand_symbol_bbox": [
+      380,
+      411,
+      642,
+      612
+    ]
+  },
+  "samsara": {
+    "path": "samsara.png",
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "bytes": 473009,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "zero_alpha_pixels": 708820,
+    "nonzero_alpha_bbox": [
+      0,
+      0,
+      1019,
+      1024
+    ],
+    "strong_ring_bbox": [
+      85,
+      76,
+      934,
+      929
+    ],
+    "fitted_outer_ring_center": [
+      509.81,
+      502.35
+    ],
+    "fitted_outer_ring_radius": 426.16,
+    "brand_symbol_bbox": [
+      379,
+      386,
+      643,
+      637
+    ]
+  },
+  "netradyne": {
+    "path": "netradyne.png",
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "bytes": 511942,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "zero_alpha_pixels": 717480,
+    "nonzero_alpha_bbox": [
+      0,
+      0,
+      1019,
+      1024
+    ],
+    "strong_ring_bbox": [
+      85,
+      76,
+      934,
+      929
+    ],
+    "fitted_outer_ring_center": [
+      509.81,
+      502.35
+    ],
+    "fitted_outer_ring_radius": 426.16,
+    "brand_symbol_bbox": [
+      379,
+      379,
+      643,
+      643
+    ]
+  },
+  "master": {
+    "path": "master.png",
+    "format": "PNG",
+    "mode": "RGBA",
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "bytes": 3236322,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "zero_alpha_pixels": 2984278,
+    "nonzero_alpha_bbox": [
+      0,
+      0,
+      2038,
+      2048
+    ],
+    "strong_ring_bbox": [
+      170,
+      152,
+      1870,
+      1858
+    ],
+    "fitted_outer_ring_center": [
+      1020.17,
+      1005.17
+    ],
+    "fitted_outer_ring_radius": 852.76
+  },
+  "archive_note": "Applied, Samsara, and Netradyne branded PNG measurements describe unused local production assets; only the unbranded master is used by the published presentation."
+}

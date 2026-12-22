@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "applied": "https://d2ol7oe51mr4n9.cloudfront.net/user_38uQtBHuvTbaRKXvt97RwZl00Zo/3c551c68-6150-49a5-ab17-efade3b12498.png",
+    "samsara": "https://d2ol7oe51mr4n9.cloudfront.net/user_38uQtBHuvTbaRKXvt97RwZl00Zo/cf1e7160-b228-414b-b07c-9e164d8daeda.png",
+    "netradyne": "https://d2ol7oe51mr4n9.cloudfront.net/user_38uQtBHuvTbaRKXvt97RwZl00Zo/e66efb43-c6dc-4110-b0ca-a31be683ae28.png",
+    "master": "https://d8j0ntlcm91z4.cloudfront.net/user_38uQtBHuvTbaRKXvt97RwZl00Zo/hf_20261222_131026_90c56c2a-631a-48df-878a-a08e11aab095.png"
+  },
+  "source": "User-supplied Higgsfield assets",
+  "modifications": "None; the runtime master is included. Unused branded source originals are retained in the local production archive.",
+  "inspection": {
+    "genuine_alpha": true,
+    "checkerboard_baked_in": false,
+    "notes": "All original files inspected visually. Use the unbranded master three times with independently positioned company symbols. The ring has small source-image asymmetry; center and radius should use geometry.json rather than the exact image midpoint."
+  }
+}

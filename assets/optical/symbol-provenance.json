@@ -1,0 +1,59 @@
+{
+  "applied": {
+    "file": "symbol-applied.svg",
+    "viewBox": "0 0 100 100",
+    "artwork_bounds": [
+      196.4008,
+      196.4008,
+      343.1095,
+      261.8678
+    ],
+    "normalization": "Uniform scale and translation only; maximum symbol dimension 84 in a 100-square viewBox",
+    "color": "#e9e9e6",
+    "path_count": 1,
+    "source": "https://www1.appliedsystems.com/globalassets/all-documents/brand-assets/applied-brand-hub/applied-logo-suite-2026.zip",
+    "source_local": "applied-source.svg",
+    "extraction": "Final two compound-path subpaths are the standalone Applied mark; wordmark paths omitted."
+  },
+  "samsara": {
+    "file": "symbol-samsara.svg",
+    "viewBox": "0 0 100 100",
+    "artwork_bounds": [
+      0.441406,
+      0.0292969,
+      100.769594,
+      96.3492031
+    ],
+    "normalization": "Uniform scale and translation only; maximum symbol dimension 84 in a 100-square viewBox",
+    "color": "#e9e9e6",
+    "path_count": 4,
+    "source": "https://www.samsara.com/",
+    "source_local": "../brands/samsara.svg",
+    "extraction": "First four official header SVG paths form the owl mark; wordmark path omitted."
+  },
+  "netradyne": {
+    "file": "symbol-netradyne.svg",
+    "viewBox": "0 0 100 100",
+    "artwork_bounds": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "normalization": "Uniform scale and translation only; maximum symbol dimension 84 in a 100-square viewBox",
+    "color": "#e9e9e6",
+    "path_count": 3,
+    "source": "https://www.netradyne.com/",
+    "source_local": "../brands/netradyne-original.svg",
+    "extraction": "Three original green footer-symbol paths retained; wordmark and registration mark omitted."
+  },
+  "dozer": {
+    "file": "dozer.svg",
+    "source": "https://www.dozer.ai/dozer-logo.svg",
+    "source_local": "dozer-source.svg",
+    "viewBox": "0 0 147 44",
+    "changes": "Official wordmark path geometry unchanged; gold fill adapted to uniform platinum #e9e9e6 for the monochrome composition."
+  },
+  "usage": "Company marks are presented only as career experience references in a personal portfolio, not as affiliation or endorsement claims.",
+  "verification": "All four final SVGs rendered locally and visually inspected; company mark geometry is unchanged."
+}

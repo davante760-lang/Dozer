@@ -1,0 +1,31 @@
+@font-face{font-family:Geist;src:url('../../assets/Geist-Variable.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--background:#08090a;--platinum:#ececea;--silver:#aeb1b5;--champagne:#d7cbb7;--hairline:#ffffff13}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--background);color:var(--platinum);font-family:Geist,Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow-x:clip}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:1px solid var(--champagne);outline-offset:7px;border-radius:2px}::selection{background:#d7cbb733;color:#fff}
+h1,h2,ul,blockquote{margin:0}
+.speaking-sheet{width:min(1500px,100%);height:100svh;min-height:560px;margin-inline:auto;padding:clamp(22px,3.2vh,42px) clamp(32px,5.2vw,90px);display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;row-gap:clamp(22px,4.2vh,46px)}
+.sheet-masthead{display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:15px;line-height:1.5}
+.identity{font-weight:600;letter-spacing:-.025em}.identity span{color:var(--champagne)}
+.back-link{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--silver);transition:color .2s}.back-link:hover{color:var(--platinum)}.back-link svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:clamp(40px,4.75vw,72px);line-height:1.08;font-weight:480;letter-spacing:-.055em;text-wrap:balance;animation:arrive .8s cubic-bezier(.2,.7,.2,1) both}
+h1 span{color:#b4b5b4}
+.dna-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(70px,9vw,136px);min-height:0;position:relative}
+.dna-columns::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--hairline)}
+.dna-column{display:grid;grid-template-rows:auto minmax(0,1fr);gap:clamp(15px,2.2vh,25px);min-width:0;min-height:0}
+.dna-column h2{display:flex;align-items:center;gap:16px;color:var(--champagne);font-size:clamp(15px,1.25vw,19px);font-weight:450;line-height:1.35;letter-spacing:.015em;animation:arrive .75s .08s both}
+.dna-column h2::before{content:"";width:26px;height:1px;background:#d7cbb799;flex:none}
+.dna-list{list-style:none;padding:0;display:grid;grid-template-rows:repeat(6,minmax(0,1fr));min-height:0}
+.dna-list li{display:flex;align-items:center;gap:clamp(17px,1.6vw,24px);font-size:clamp(21px,2vw,30px);font-weight:400;line-height:1.3;letter-spacing:-.025em;white-space:nowrap;animation:arrive .75s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.17s + var(--order)*.085s)}
+.personal .dna-list li{animation-delay:calc(.22s + var(--order)*.085s)}
+.dna-list svg{flex:none;width:clamp(26px,2.3vw,33px);height:clamp(26px,2.3vw,33px);color:#aeb1b4;overflow:visible}
+.closing-line{padding-top:clamp(19px,3vh,32px);border-top:1px solid var(--hairline);text-align:center;font-size:clamp(25px,2.45vw,37px);font-weight:430;line-height:1.3;letter-spacing:-.035em;animation:arrive .9s .73s both}
+.closing-line span{display:block}.closing-line span+span{color:var(--champagne);margin-top:3px}
+@keyframes arrive{from{opacity:0;transform:translate3d(0,10px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@media(min-width:901px) and (max-height:740px){.speaking-sheet{padding-block:20px;row-gap:22px}h1{font-size:clamp(40px,4.4vw,60px)}.dna-column{gap:12px}.dna-list li{font-size:clamp(21px,1.85vw,27px)}.closing-line{font-size:28px;padding-top:20px}}
+@media(min-width:901px) and (max-height:620px){.speaking-sheet{padding-block:16px;row-gap:16px}.sheet-masthead{font-size:14px}h1{font-size:44px}.dna-list li{font-size:22px}.dna-list svg{width:26px;height:26px}.closing-line{font-size:25px;padding-top:16px}}
+@media(max-width:1100px) and (min-width:901px){.speaking-sheet{padding-inline:42px}.dna-columns{gap:70px}.dna-list li{font-size:23px;gap:17px}.dna-list svg{width:27px;height:27px}}
+@media(max-width:900px){.speaking-sheet{height:auto;min-height:100svh;padding:24px clamp(22px,5vw,40px) 36px;gap:38px}.sheet-masthead{font-size:14px}.back-link{font-size:11px;gap:8px}.back-link svg{width:14px;height:14px}h1{font-size:clamp(39px,7.4vw,62px);max-width:16ch;line-height:1.1}.dna-columns{grid-template-columns:1fr;gap:36px}.dna-columns::after{display:none}.dna-column{gap:17px}.dna-column h2{font-size:17px}.dna-list{gap:17px;grid-template-rows:none}.dna-list li{font-size:clamp(21px,3.4vw,28px);white-space:normal;min-height:31px;gap:18px}.dna-list svg{width:27px;height:27px}.closing-line{font-size:clamp(23px,4.5vw,31px);padding-top:28px}}
+@media(max-width:380px){.sheet-masthead{gap:12px}.back-link{font-size:10px;gap:6px}.identity{font-size:13px}.dna-list li{font-size:20px}.closing-line{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -4,158 +4,203 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B0D12">
-  <meta name="description" content="Beyond the résumé: the experience, character, and ownership Dave Alexander brings to a team.">
+  <meta name="description" content="Risk. Customers. Technology. Three experiences that come together at Dozer.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dave Alexander | Beyond the résumé">
-  <meta property="og:description" content="Experience is what I bring. Character is how I apply it.">
+  <meta property="og:description" content="Risk. Customers. Technology. Three experiences that come together at Dozer.">
   <title>Dave Alexander | Beyond the résumé</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./beyond.css">
-  <link rel="stylesheet" href="./helix.css">
-  <script src="./helix.js" defer></script>
-  <script src="./beyond.js" defer></script>
+  <link rel="stylesheet" href="./convergence.css?v=opaque-lettering-6">
+  <link rel="stylesheet" href="./intangibles-home.css">
+  <script src="./assets/vendor/gsap.min.js" defer></script>
+  <script src="./convergence.js?v=full-size-fades-1" defer></script>
+  <script src="./beyond.js?v=home-intangibles-1" defer></script>
 </head>
-<body>
+<body class="simple-home">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Dave Alexander, back to top">Dave Alexander<span aria-hidden="true">.</span></a>
     <nav aria-label="Page sections">
-      <a href="#experience">Experience</a>
-      <a href="#project">The project</a>
-      <a href="#character">Character</a>
+      <a href="#top">The story</a>
+      <a href="#project">The work</a>
+      <a href="#intangibles">Intangibles</a>
+      <a href="#character">About me</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-dna" aria-hidden="true"></div>
-      <div class="hero-content wrap">
-        <p class="eyebrow">Dave Alexander</p>
-        <h1 id="hero-title">Beyond the résumé<span class="blue-period">.</span></h1>
-        <p class="hero-statement">Experience is what I bring.<br><strong>Character is how I apply it.</strong></p>
-        <a class="button button-primary" href="#experience">See what I bring</a>
-      </div>
-      <div class="hero-rule" aria-hidden="true"></div>
-    </section>
-
-    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Professional DNA</p>
-          <h2 id="experience-title">Experience that compounds.</h2>
-          <span class="heading-rule" aria-hidden="true"></span>
+    <!-- CONVERGENCE STORY START -->
+    <section id="top" class="convergence" data-convergence aria-label="Three experiences. One opportunity.">
+      <div class="convergence-intro" data-story-intro hidden>
+        <div class="intro-content">
+          <div class="intro-logo" role="img" aria-label="The Intangibles">
+            <span class="intro-article" aria-hidden="true">The</span>
+            <span class="intro-name" aria-hidden="true"><img class="intro-glitter" src="./assets/intro-glitter.svg?v=wide-1" width="2640" height="1232" alt="" aria-hidden="true"><span class="intro-name-text">Intangibles</span></span>
+          </div>
+          <button class="intro-enter" type="button" data-story-enter aria-controls="convergence-presentation">Begin <span aria-hidden="true">↗</span></button>
         </div>
-        <dl class="experience-grid">
-          <div><dt>Industry relationships</dt><dd>Connections across Samsara, Netradyne, construction technology, and physical operations.</dd></div>
-          <div><dt>Competitive perspective</dt><dd>Selling from market-leading and challenger positions.</dd></div>
-          <div><dt>Field experience</dt><dd>Hardware deployments, evaluations, and complex buying committees.</dd></div>
-          <div><dt>Trial-to-close experience</dt><dd>Connecting technical evidence to a buying decision.</dd><dd><a class="text-link card-link" href="./trial-to-decision/">See an evaluation in practice</a></dd></div>
-          <div><dt>Technical fluency</dt><dd>Turning computer vision, edge computing, and telematics into commercial relevance.</dd></div>
-        </dl>
+        <p class="intro-signature">Dave Alexander <span aria-hidden="true">·</span> Beyond the résumé</p>
+      </div>
+      <div class="convergence-stage" id="convergence-presentation">
+        <div class="convergence-masthead">
+          <div><p class="convergence-kicker">The Intangibles</p><h1 class="sr-only">The Intangibles — Three experiences. One opportunity.</h1></div>
+          <div class="convergence-tools"><button type="button" data-reading-mode hidden>Read all chapters</button><a href="#project">See the work <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="convergence-composition">
+          <figure class="convergence-visual" aria-label="Three platinum optical rings connect Applied Systems, Samsara and Netradyne at Dozer">
+            <div class="optical-scene">
+              <div class="optical-atmosphere" data-atmosphere aria-hidden="true"></div>
+              <div class="optical-component" data-lens="applied" style="transform:translate3d(50.0%,31.944444444444443%,0) scale(1)" aria-hidden="true"><img class="optical-ring" src="./assets/optical/master.png" alt="" width="2048" height="2048" decoding="async" fetchpriority="high"></div>
+              <div class="optical-component" data-lens="samsara" style="transform:translate3d(35.625%,59.60914484311401%,0) scale(1)" aria-hidden="true"><img class="optical-ring" src="./assets/optical/master.png" alt="" width="2048" height="2048" decoding="async"></div>
+              <div class="optical-component" data-lens="netradyne" style="transform:translate3d(64.375%,59.60914484311401%,0) scale(1)" aria-hidden="true"><img class="optical-ring" src="./assets/optical/master.png" alt="" width="2048" height="2048" decoding="async"></div>
+              <svg class="optical-illumination" viewBox="0 0 800 720" aria-hidden="true" focusable="false">
+                <defs>
+                  <clipPath id="clip-applied" clipPathUnits="userSpaceOnUse"><circle data-clip="applied" cx="400" cy="230" r="200"/></clipPath>
+                  <clipPath id="clip-samsara" clipPathUnits="userSpaceOnUse"><circle data-clip="samsara" cx="285" cy="429.18584287042086" r="200"/></clipPath>
+                  <clipPath id="clip-netradyne" clipPathUnits="userSpaceOnUse"><circle data-clip="netradyne" cx="515" cy="429.18584287042086" r="200"/></clipPath>
+                </defs>
+                <g class="intersection-pair" data-pair="applied-samsara" clip-path="url(#clip-applied)"><g clip-path="url(#clip-samsara)"><rect width="800" height="720"/></g></g>
+                <g class="intersection-pair" data-pair="applied-netradyne" clip-path="url(#clip-applied)"><g clip-path="url(#clip-netradyne)"><rect width="800" height="720"/></g></g>
+                <g class="intersection-pair" data-pair="samsara-netradyne" clip-path="url(#clip-samsara)"><g clip-path="url(#clip-netradyne)"><rect width="800" height="720"/></g></g>
+                <g data-center-halo class="intersection-core" clip-path="url(#clip-applied)"><g clip-path="url(#clip-samsara)"><g clip-path="url(#clip-netradyne)"><rect width="800" height="720"/></g></g></g>
+                <circle class="lens-pulse" data-pulse="applied" cx="400" cy="230" r="200" pathLength="1"/>
+                <circle class="lens-pulse" data-pulse="samsara" cx="285" cy="429.18584287042086" r="200" pathLength="1"/>
+                <circle class="lens-pulse" data-pulse="netradyne" cx="515" cy="429.18584287042086" r="200" pathLength="1"/>
+              </svg>
+              <div class="optical-symbol symbol-applied" data-symbol="applied" style="transform:translate3d(50.0%,31.944444444444443%,0) scale(1)"><button class="lens-label" type="button" disabled data-lens-control="applied" aria-label="Explore Applied Systems experience"><img class="company-symbol" src="./assets/optical/symbol-applied.svg" alt="" width="100" height="100"><span>Applied Systems</span></button></div>
+              <div class="optical-symbol symbol-samsara" data-symbol="samsara" style="transform:translate3d(35.625%,59.60914484311401%,0) scale(1)"><button class="lens-label" type="button" disabled data-lens-control="samsara" aria-label="Explore Samsara experience"><img class="company-symbol" src="./assets/optical/symbol-samsara.svg" alt="" width="100" height="100"><span>Samsara</span></button></div>
+              <div class="optical-symbol symbol-netradyne" data-symbol="netradyne" style="transform:translate3d(64.375%,59.60914484311401%,0) scale(1)"><button class="lens-label" type="button" disabled data-lens-control="netradyne" aria-label="Explore Netradyne experience"><img class="company-symbol" src="./assets/optical/symbol-netradyne.svg" alt="" width="100" height="100"><span>Netradyne</span></button></div>
+              <button class="optical-destination" data-center type="button" disabled aria-label="Explore the convergence at Dozer" style="top:50.38757804355749%"><img src="./assets/optical/dozer.svg" width="147" height="44" alt="Dozer"><span>The opportunity</span></button>
+            </div>
+            <figcaption><span class="diagram-instruction">Select a symbol to explore</span></figcaption>
+          </figure>
+
+          <div class="convergence-copy" role="region" aria-label="Chapter details" tabindex="0">
+            <article id="chapter-applied" data-panel="applied" class="convergence-panel" aria-labelledby="applied-heading">
+              <p class="chapter-eyebrow" data-reveal><span>01 / 04</span> Applied Systems</p>
+              <h2 id="applied-heading" data-reveal>I understand risk.</h2>
+              <p class="chapter-summary" data-reveal>Insurance taught me how buyers weigh cost, liability, and change.</p>
+            </article>
+            <article id="chapter-samsara" data-panel="samsara" class="convergence-panel" aria-labelledby="samsara-heading">
+              <p class="chapter-eyebrow" data-reveal><span>02 / 04</span> Samsara</p>
+              <h2 id="samsara-heading" data-reveal>I know the customer.</h2>
+              <p class="chapter-summary" data-reveal>I sold to construction and operations teams, turning real-world trials into buying decisions.</p>
+              <a class="chapter-evidence" data-reveal href="./trial-to-decision/">See a deal in practice <span aria-hidden="true">↗</span></a>
+            </article>
+            <article id="chapter-netradyne" data-panel="netradyne" class="convergence-panel" aria-labelledby="netradyne-heading">
+              <p class="chapter-eyebrow" data-reveal><span>03 / 04</span> Netradyne</p>
+              <h2 id="netradyne-heading" data-reveal>I make technology make sense.</h2>
+              <p class="chapter-summary" data-reveal>I translate machine vision and edge computing into business value buyers understand.</p>
+              <a class="chapter-evidence" data-reveal href="./field-to-brand/">See my messaging work <span aria-hidden="true">↗</span></a>
+            </article>
+            <article id="chapter-convergence" data-panel="convergence" class="convergence-panel" aria-labelledby="convergence-heading">
+              <p class="chapter-eyebrow" data-reveal><span>04 / 04</span> Dozer</p>
+              <h2 id="convergence-heading" data-reveal>Three experiences.<br>One opportunity.</h2>
+              <p class="chapter-summary" data-reveal>Risk. Customers. Technology.</p>
+              <p class="convergence-destination" data-reveal>It comes together at Dozer.</p>
+              <a class="chapter-evidence" href="#project" data-reveal>See the work <span aria-hidden="true">↓</span></a>
+            </article>
+          </div>
+        </div>
+
+        <div class="convergence-controls">
+          <nav class="chapter-nav" aria-label="Experience chapters">
+            <button type="button" data-chapter-jump="applied" aria-controls="chapter-applied"><span>01</span>Applied</button>
+            <button type="button" data-chapter-jump="samsara" aria-controls="chapter-samsara"><span>02</span>Samsara</button>
+            <button type="button" data-chapter-jump="netradyne" aria-controls="chapter-netradyne"><span>03</span>Netradyne</button>
+            <button type="button" data-chapter-jump="convergence" aria-controls="chapter-convergence"><span>04</span>Convergence</button>
+          </nav>
+          <div class="presentation-bar">
+            <button type="button" class="skip-convergence" data-skip-convergence>Skip to convergence <span aria-hidden="true">↗</span></button>
+            <div class="presentation-actions"><button type="button" data-replay aria-label="Replay from the title screen"><span aria-hidden="true">↺</span> Replay</button><span class="step-count" data-step-count aria-hidden="true">01 / 04</span><button class="arrow-control" type="button" data-prev aria-label="Previous chapter">←</button><button class="arrow-control" type="button" data-next aria-label="Next chapter">→</button></div>
+          </div>
+          <progress data-progress class="convergence-progress" max="100" value="0" aria-label="Experience sequence progress"></progress>
+          <p data-status class="sr-only" aria-live="polite" aria-atomic="true"></p>
+        </div>
       </div>
     </section>
+    <div class="secondary-film">
+      <a href="./assets/convergence/source/cinematic-reveal.mp4" data-film-open class="film-trigger"><span class="film-play" aria-hidden="true">▶</span><span>Watch the 12-second film</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <dialog class="film-dialog" data-film-dialog aria-labelledby="film-dialog-title">
+      <div class="film-dialog-top"><h2 id="film-dialog-title">A different view of the opportunity.</h2><button type="button" data-film-close aria-label="Close film">Close <span aria-hidden="true">×</span></button></div>
+      <video data-film controls playsinline preload="none" poster="./assets/convergence/reality-1280.webp" data-src="./assets/convergence/source/cinematic-reveal.mp4" aria-label="Cinematic excavator film with Dozer’s demonstrated operator interface"></video>
+      <p>Higgsfield film · Illustrative environment, with Dozer’s publicly demonstrated interface.</p>
+    </dialog>
+    <!-- CONVERGENCE STORY END -->
 
     <section class="section project-section" id="project" aria-labelledby="project-title">
       <div class="wrap">
         <div class="section-heading">
           <p class="eyebrow">Featured project</p>
-          <h2 id="project-title">From the field to the brand.</h2>
-          <span class="heading-rule" aria-hidden="true"></span>
-          <p class="section-deck">Cross-functional leadership in practice.</p>
+          <h2 id="project-title">Why Netradyne</h2>
         </div>
         <div class="project-layout">
           <figure class="project-figure">
-            <a class="browser-frame" href="./field-to-brand/" aria-label="See my contribution to Why Netradyne">
+            <a class="browser-frame" href="./field-to-brand/" aria-label="See my work on Why Netradyne">
               <div class="browser-bar" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>why.netradyne.com</span><svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-9 9M10 5H5v14h14v-5"/></svg></div>
-              <img src="./assets/why-netradyne-live.jpg" width="1265" height="712" alt="The live Why Netradyne homepage, featuring The Real-World Intelligence Platform and a driver safety video." loading="lazy" decoding="async">
+              <img src="./assets/why-netradyne-live.jpg" width="1265" height="712" alt="The Why Netradyne website." loading="lazy" decoding="async">
             </a>
-            <figcaption>Live project · Sales × Marketing × Product</figcaption>
           </figure>
           <div class="project-story">
-            <h3>Why Netradyne</h3>
-            <p class="project-role">Sales Lead — Messaging &amp; Positioning</p>
-            <p>I partnered with Marketing and Product to turn customer conversations, competitive evaluations, and buyer objections into commercially relevant messaging.</p>
-            <div class="project-actions"><a class="button button-primary" href="./field-to-brand/">See my contribution</a><a class="text-link" href="https://why.netradyne.com/" target="_blank" rel="noopener noreferrer">Explore the live project<span class="sr-only"> (opens in a new tab)</span></a></div>
+            <p>I helped Marketing and Product turn what we heard from buyers into clearer messaging.</p>
+            <a class="text-link" href="./field-to-brand/">See my contribution <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <ol class="insight-flow" aria-label="How field experience informs the business">
-          <li>Field experience</li><li>Customer insights</li><li>Commercial messaging</li>
-        </ol>
       </div>
     </section>
 
-    <section class="section" id="character" aria-labelledby="character-title">
+    <section class="home-intangibles" id="intangibles" aria-labelledby="intangibles-title">
+      <div class="intangibles-sheet">
+    <h2 class="intangibles-heading" id="intangibles-title">What I Bring <span>to the Table.</span></h2>
+
+    <div class="dna-columns">
+      <section class="dna-column professional" aria-labelledby="professional-dna-title">
+        <h3 id="professional-dna-title">Professional DNA</h3>
+        <ul class="dna-list">
+          <li style="--order:0"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#commercial-intuition"/></svg><span>Commercial intuition</span></li>
+          <li style="--order:1"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#industry-relationships"/></svg><span>Industry relationships</span></li>
+          <li style="--order:2"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#technical-fluency"/></svg><span>Technical fluency</span></li>
+          <li style="--order:3"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#sales-discipline"/></svg><span>Sales discipline</span></li>
+          <li style="--order:4"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#competitive-intelligence"/></svg><span>Competitive intelligence</span></li>
+          <li style="--order:5"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#cross-functional-influence"/></svg><span>Cross-functional influence</span></li>
+        </ul>
+      </section>
+
+      <section class="dna-column personal" aria-labelledby="personal-dna-title">
+        <h3 id="personal-dna-title">Personal DNA</h3>
+        <ul class="dna-list">
+          <li style="--order:0"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#intellectual-curiosity"/></svg><span>Intellectual curiosity</span></li>
+          <li style="--order:1"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#resourcefulness"/></svg><span>Resourcefulness</span></li>
+          <li style="--order:2"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#ownership-mentality"/></svg><span>Ownership mentality</span></li>
+          <li style="--order:3"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#competitive-drive"/></svg><span>Competitive drive</span></li>
+          <li style="--order:4"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#coachability"/></svg><span>Coachability</span></li>
+          <li style="--order:5"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="./beyond/intangibles/icons.svg#builder-mentality"/></svg><span>Builder mentality</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <blockquote class="closing-line"><span>Execute like a market leader.</span><span>Think like a challenger.</span></blockquote>
+      </div>
+    </section>
+
+    <section class="section simple-about" id="character" aria-labelledby="character-title">
+      <div class="wrap simple-about-layout">
+        <h2 id="character-title">A little about me.</h2>
+        <p>I’m a husband and father who values fitness, learning, and building things. At work, that means staying curious, taking ownership, and getting better.</p>
+      </div>
+    </section>
+
+    <section class="section simple-invitation" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Personal DNA</p>
-          <h2 id="character-title">How I’m wired.</h2>
-          <span class="heading-rule" aria-hidden="true"></span>
-        </div>
-        <dl class="character-grid">
-          <div><dt>Intellectual curiosity</dt><dd>Understand, question, improve.</dd></div>
-          <div><dt>Resourcefulness</dt><dd>Build what’s missing.</dd></div>
-          <div><dt>Ownership</dt><dd>Own the outcome.</dd></div>
-          <div><dt>Competitive drive</dt><dd>Keep pursuing mastery.</dd></div>
-          <div><dt>Coachability</dt><dd>Seek feedback. Act on it.</dd></div>
-          <div><dt>Resilience</dt><dd>Adapt and keep moving.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="standards-section" id="standards" aria-labelledby="standards-title">
-      <div class="wrap standards-layout">
-        <div class="standards-intro"><p class="eyebrow">The person behind the work</p><h2 id="standards-title">The standards I set for myself.</h2><p>The same discipline shapes how I train, learn, and work: show up consistently, especially when progress takes time.</p></div>
-        <dl class="standards-grid">
-          <div><dt>Discipline</dt><dd>Commitment to fitness and personal growth.</dd></div>
-          <div><dt>Curiosity</dt><dd>Learning beyond my role.</dd></div>
-          <div><dt>Resilience</dt><dd>Momentum through uncertainty and setbacks.</dd></div>
-          <div><dt>Responsibility</dt><dd>Husband and father. Accountability with a long view.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section practice-section" id="practice" aria-labelledby="practice-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">A builder’s mentality</p>
-          <h2 id="practice-title">How I put it into practice.</h2>
-          <span class="heading-rule" aria-hidden="true"></span>
-        </div>
-        <div class="practice-grid">
-          <article><svg class="practice-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="21" rx="3"/><path d="M4 11h24M12 16l-3 3 3 3M20 16l3 3-3 3M17 15l-2 8"/></svg><h3>Building</h3><p>AI-assisted websites and practical sales resources.</p></article>
-          <article><svg class="practice-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5v22h20M11 21l5-7 5 3 6-9"/><circle cx="16" cy="14" r="2"/><circle cx="21" cy="17" r="2"/></svg><h3>Experimenting</h3><p>Prospecting informed by operational trends and buying triggers.</p><a class="text-link card-link" href="./prospecting-workflow/">Explore the workflow</a></article>
-          <article><svg class="practice-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M25 12a10 10 0 1 0 0 8M25 5v7h-7M11 16l3 3 7-7"/></svg><h3>Improving</h3><p>Examining communication gaps and refining my approach.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contribution-section" id="contribution" aria-labelledby="contribution-title">
-      <div class="wrap">
-        <div class="section-heading"><p class="eyebrow">Beyond individual performance</p><h2 id="contribution-title">A contribution that compounds.</h2><span class="heading-rule" aria-hidden="true"></span></div>
-        <div class="contribution-map" role="group" aria-label="Sales connected to Marketing, Product, Enablement, and Culture">
-          <svg class="contribution-lines" viewBox="0 0 1080 300" preserveAspectRatio="none" aria-hidden="true"><path d="M250 65H350L440 150M250 235H350L440 150M830 65H730L640 150M830 235H730L640 150"/></svg>
-          <div class="contribution-center"><p class="eyebrow">Revenue</p><h3>Sales</h3><p>Own complex sales cycles.</p></div>
-          <div class="contribution-node marketing"><h3>Marketing</h3><p>Customer insights into positioning.</p></div>
-          <div class="contribution-node product"><h3>Product</h3><p>Market feedback and operational requirements.</p></div>
-          <div class="contribution-node enablement"><h3>Enablement</h3><p>Repeatable workflows and resources.</p></div>
-          <div class="contribution-node culture"><h3>Culture</h3><p>Curiosity, accountability, ambition, constructive feedback.</p></div>
-        </div>
-        <p class="contribution-close">“I want my contribution to compound beyond my individual quota.”</p>
-      </div>
-    </section>
-
-    <section class="section alignment-section" id="alignment" aria-labelledby="alignment-title">
-      <div class="wrap">
-        <p class="eyebrow">Mutual alignment</p>
-        <h2 id="alignment-title">People worth building with.</h2>
-        <p class="alignment-intro">I’m drawn to teams that value:</p>
-        <ul class="values-list"><li>Intellectual honesty</li><li>Mutual accountability</li><li>Constructive disagreement</li><li>Shared ambition</li><li>Customer obsession</li><li>Continuous improvement</li></ul>
-        <blockquote>“I’m looking for a team whose success I can meaningfully influence, and people who will challenge me to become better along the way.”</blockquote>
+        <h2 id="contact-title">Let’s talk about what we could build together.</h2>
+        <a class="text-link" href="mailto:alexanderdave619@gmail.com">Start a conversation <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer wrap"><div><span>Dave Alexander</span><p>Built with intention.</p></div><a href="https://davealexander.me/" target="_blank" rel="noopener noreferrer">davealexander.me<span class="sr-only"> (opens in a new tab)</span></a></footer>
+  <footer class="site-footer wrap"><div><span>Dave Alexander</span></div><a href="https://davealexander.me/" target="_blank" rel="noopener noreferrer">davealexander.me<span class="sr-only"> (opens in a new tab)</span></a></footer>
 </body>
 </html>
